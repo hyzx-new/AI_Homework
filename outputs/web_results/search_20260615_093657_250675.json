@@ -1,0 +1,13 @@
+{
+  "id": "search_20260615_093657_250675",
+  "action": "search",
+  "query": "今天天气",
+  "result": {
+    "ok": false,
+    "query": "今天天气",
+    "provider": "",
+    "searched_at": "2026-06-15 09:36:57",
+    "results": [],
+    "error": "联网搜索失败，请检查网络连接后重试。DuckDuckGo: <urlopen error timed out>；Bing: <urlopen error [Errno 11001] getaddrinfo failed>"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "text_20260615_091349_645388",
+  "action": "text",
+  "input": "你有病啊",
+  "result": {
+    "text": "你有病啊",
+    "label": "middle",
+    "label_zh": "中间",
+    "scores": {
+      "negative": 0.1707,
+      "middle": 0.5286,
+      "positive": 0.3007
+    },
+    "keywords": [],
+    "suggestion": "用户情绪处于中间状态，建议继续询问具体需求，并给出清晰步骤或补充信息。"
+  }
+}

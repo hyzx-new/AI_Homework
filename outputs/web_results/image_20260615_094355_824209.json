@@ -1,0 +1,64 @@
+{
+  "id": "image_20260615_094355_824209",
+  "action": "image",
+  "source_name": "upload_20260615_094355_177687_7d9112cf34971e8f0a7c962e718e791e.jpg",
+  "input_image": "outputs/uploads/upload_20260615_094355_177687_7d9112cf34971e8f0a7c962e718e791e.jpg",
+  "annotated_image": "outputs/image_results/image_20260615_094355_824209_annotated.jpg",
+  "recognition_result": {
+    "image": "upload_20260615_094355_177687_7d9112cf34971e8f0a7c962e718e791e.jpg",
+    "width": 1279,
+    "height": 1706,
+    "detections": [
+      {
+        "category": "car",
+        "name_zh": "汽车",
+        "confidence": 1.0,
+        "bbox": [
+          142,
+          480,
+          914,
+          787
+        ],
+        "source": "opencv_mobilenetssd_car"
+      }
+    ],
+    "classification_top5": [
+      {
+        "label": "shopping basket",
+        "confidence": 0.0908
+      },
+      {
+        "label": "toaster",
+        "confidence": 0.0568
+      },
+      {
+        "label": "carpenter's kit, tool kit",
+        "confidence": 0.043
+      },
+      {
+        "label": "hamper",
+        "confidence": 0.0415
+      },
+      {
+        "label": "cornet, horn, trumpet, trump",
+        "confidence": 0.0331
+      }
+    ],
+    "final_labels": [
+      {
+        "category": "car",
+        "name_zh": "汽车",
+        "confidence": 1.0,
+        "source": "opencv_mobilenetssd_car",
+        "raw_label": "car"
+      },
+      {
+        "category": "plant",
+        "name_zh": "植物/草地",
+        "confidence": 0.0331,
+        "source": "squeezenet_classification",
+        "raw_label": "cornet, horn, trumpet, trump"
+      }
+    ]
+  }
+}

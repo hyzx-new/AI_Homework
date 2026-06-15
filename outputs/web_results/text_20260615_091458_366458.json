@@ -1,0 +1,19 @@
+{
+  "id": "text_20260615_091458_366458",
+  "action": "text",
+  "input": "好难过",
+  "result": {
+    "text": "好难过",
+    "label": "negative",
+    "label_zh": "负向",
+    "scores": {
+      "negative": 0.6423,
+      "middle": 0.2069,
+      "positive": 0.1508
+    },
+    "keywords": [
+      "难过"
+    ],
+    "suggestion": "检测到明显不满情绪，建议先安抚用户，再确认问题细节并给出处理方案。"
+  }
+}

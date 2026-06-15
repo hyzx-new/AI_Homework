@@ -1,0 +1,19 @@
+{
+  "id": "text_20260613_155533_598391",
+  "action": "text",
+  "input": "哈哈哈",
+  "result": {
+    "text": "哈哈哈",
+    "label": "positive",
+    "label_zh": "正向",
+    "scores": {
+      "negative": 0.0772,
+      "middle": 0.1976,
+      "positive": 0.7252
+    },
+    "keywords": [
+      "哈哈哈"
+    ],
+    "suggestion": "用户情绪较积极，可以确认满意点，并继续推荐相关服务或内容。"
+  }
+}

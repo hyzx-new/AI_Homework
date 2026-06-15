@@ -1,0 +1,73 @@
+{
+  "source_image": "data\\images\\face_portrait_01.jpg",
+  "annotated_image": "outputs\\image_results\\demo_image_20260613_155232_090325_face_portrait_01_annotated.jpg",
+  "result": {
+    "image": "face_portrait_01.jpg",
+    "width": 1440,
+    "height": 1944,
+    "detections": [
+      {
+        "category": "face",
+        "name_zh": "人脸",
+        "confidence": 0.86,
+        "bbox": [
+          355,
+          368,
+          723,
+          723
+        ],
+        "source": "opencv_haar_face"
+      },
+      {
+        "category": "person",
+        "name_zh": "人物",
+        "confidence": 0.9998,
+        "bbox": [
+          3,
+          33,
+          1433,
+          1911
+        ],
+        "source": "opencv_mobilenetssd_person"
+      }
+    ],
+    "classification_top5": [
+      {
+        "label": "suit, suit of clothes",
+        "confidence": 0.2883
+      },
+      {
+        "label": "bow tie, bow-tie, bowtie",
+        "confidence": 0.1371
+      },
+      {
+        "label": "lab coat, laboratory coat",
+        "confidence": 0.0744
+      },
+      {
+        "label": "military uniform",
+        "confidence": 0.0437
+      },
+      {
+        "label": "racket, racquet",
+        "confidence": 0.0327
+      }
+    ],
+    "final_labels": [
+      {
+        "category": "person",
+        "name_zh": "人物",
+        "confidence": 0.9998,
+        "source": "opencv_mobilenetssd_person",
+        "raw_label": "person"
+      },
+      {
+        "category": "face",
+        "name_zh": "人脸",
+        "confidence": 0.86,
+        "source": "opencv_haar_face",
+        "raw_label": "face"
+      }
+    ]
+  }
+}

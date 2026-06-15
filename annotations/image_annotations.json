@@ -1,0 +1,638 @@
+{
+  "dataset_name": "Integrated Assistant Image Annotation Dataset",
+  "description": "真实图片标注数据，包含汽车、人脸、花草、植物/草地、猫、狗、兔子、松鼠等类别。",
+  "categories": [
+    {
+      "id": 1,
+      "name": "car",
+      "name_zh": "汽车"
+    },
+    {
+      "id": 2,
+      "name": "face",
+      "name_zh": "人脸"
+    },
+    {
+      "id": 3,
+      "name": "flower",
+      "name_zh": "花草"
+    },
+    {
+      "id": 4,
+      "name": "plant",
+      "name_zh": "植物/草地"
+    },
+    {
+      "id": 5,
+      "name": "cat",
+      "name_zh": "猫"
+    },
+    {
+      "id": 6,
+      "name": "dog",
+      "name_zh": "狗"
+    },
+    {
+      "id": 7,
+      "name": "rabbit",
+      "name_zh": "兔子"
+    },
+    {
+      "id": 8,
+      "name": "squirrel",
+      "name_zh": "松鼠"
+    }
+  ],
+  "images": [
+    {
+      "id": 1,
+      "file_name": "animal_cat.jpg",
+      "width": 1280,
+      "height": 1278,
+      "title": "猫真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 2,
+      "file_name": "animal_dog.jpg",
+      "width": 1280,
+      "height": 853,
+      "title": "狗真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 3,
+      "file_name": "animal_rabbit_photo.jpg",
+      "width": 1280,
+      "height": 1600,
+      "title": "兔子真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 4,
+      "file_name": "animal_squirrel.jpg",
+      "width": 800,
+      "height": 600,
+      "title": "松鼠真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 5,
+      "file_name": "car10.jpg",
+      "width": 1024,
+      "height": 574,
+      "title": "汽车真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 6,
+      "file_name": "car11.jpg",
+      "width": 800,
+      "height": 1422,
+      "title": "汽车真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 7,
+      "file_name": "car3.jpg",
+      "width": 1200,
+      "height": 800,
+      "title": "汽车真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 8,
+      "file_name": "car4.jpg",
+      "width": 1080,
+      "height": 659,
+      "title": "汽车真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 9,
+      "file_name": "car5.jpg",
+      "width": 2147,
+      "height": 2560,
+      "title": "汽车真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 10,
+      "file_name": "car7.jpg",
+      "width": 1422,
+      "height": 800,
+      "title": "汽车真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 11,
+      "file_name": "car8.jpg",
+      "width": 1280,
+      "height": 960,
+      "title": "汽车真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 12,
+      "file_name": "car9.jpg",
+      "width": 1080,
+      "height": 800,
+      "title": "汽车真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 13,
+      "file_name": "car_road_01.jpg",
+      "width": 2048,
+      "height": 1536,
+      "title": "汽车真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 14,
+      "file_name": "car_road_02.jpg",
+      "width": 640,
+      "height": 430,
+      "title": "汽车真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 15,
+      "file_name": "car_sports_01.jpg",
+      "width": 1200,
+      "height": 800,
+      "title": "汽车真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 16,
+      "file_name": "face_group_01.jpg",
+      "width": 472,
+      "height": 282,
+      "title": "人脸真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 17,
+      "file_name": "face_portrait_01.jpg",
+      "width": 1440,
+      "height": 1944,
+      "title": "人脸真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 18,
+      "file_name": "face_portrait_02.jpg",
+      "width": 687,
+      "height": 1373,
+      "title": "人脸真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 19,
+      "file_name": "flower_rose.jpg",
+      "width": 1280,
+      "height": 960,
+      "title": "花草真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 20,
+      "file_name": "flower_sunflower.jpg",
+      "width": 1280,
+      "height": 1418,
+      "title": "花草真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    },
+    {
+      "id": 21,
+      "file_name": "plant_grass.jpg",
+      "width": 800,
+      "height": 600,
+      "title": "植物/草地真实图片",
+      "source_type": "real_photo_dataset",
+      "source_url": "copied_from_previous_coursework_project",
+      "license": "teaching_demo_dataset_or_public_image_source"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 5,
+      "category_name": "cat",
+      "category_name_zh": "猫",
+      "bbox": [
+        0,
+        0,
+        1280,
+        1278
+      ],
+      "bbox_format": "xywh",
+      "area": 1635840,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 2,
+      "image_id": 2,
+      "category_id": 6,
+      "category_name": "dog",
+      "category_name_zh": "狗",
+      "bbox": [
+        0,
+        0,
+        1280,
+        853
+      ],
+      "bbox_format": "xywh",
+      "area": 1091840,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 3,
+      "image_id": 3,
+      "category_id": 7,
+      "category_name": "rabbit",
+      "category_name_zh": "兔子",
+      "bbox": [
+        0,
+        0,
+        1280,
+        1600
+      ],
+      "bbox_format": "xywh",
+      "area": 2048000,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 4,
+      "image_id": 4,
+      "category_id": 8,
+      "category_name": "squirrel",
+      "category_name_zh": "松鼠",
+      "bbox": [
+        0,
+        0,
+        800,
+        600
+      ],
+      "bbox_format": "xywh",
+      "area": 480000,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 5,
+      "image_id": 5,
+      "category_id": 1,
+      "category_name": "car",
+      "category_name_zh": "汽车",
+      "bbox": [
+        0,
+        0,
+        1024,
+        574
+      ],
+      "bbox_format": "xywh",
+      "area": 587776,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 6,
+      "image_id": 6,
+      "category_id": 1,
+      "category_name": "car",
+      "category_name_zh": "汽车",
+      "bbox": [
+        0,
+        0,
+        800,
+        1422
+      ],
+      "bbox_format": "xywh",
+      "area": 1137600,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 7,
+      "image_id": 7,
+      "category_id": 1,
+      "category_name": "car",
+      "category_name_zh": "汽车",
+      "bbox": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "bbox_format": "xywh",
+      "area": 960000,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 8,
+      "image_id": 8,
+      "category_id": 1,
+      "category_name": "car",
+      "category_name_zh": "汽车",
+      "bbox": [
+        0,
+        0,
+        1080,
+        659
+      ],
+      "bbox_format": "xywh",
+      "area": 711720,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 9,
+      "image_id": 9,
+      "category_id": 1,
+      "category_name": "car",
+      "category_name_zh": "汽车",
+      "bbox": [
+        0,
+        0,
+        2147,
+        2560
+      ],
+      "bbox_format": "xywh",
+      "area": 5496320,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 10,
+      "image_id": 10,
+      "category_id": 1,
+      "category_name": "car",
+      "category_name_zh": "汽车",
+      "bbox": [
+        0,
+        0,
+        1422,
+        800
+      ],
+      "bbox_format": "xywh",
+      "area": 1137600,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 11,
+      "image_id": 11,
+      "category_id": 1,
+      "category_name": "car",
+      "category_name_zh": "汽车",
+      "bbox": [
+        0,
+        0,
+        1280,
+        960
+      ],
+      "bbox_format": "xywh",
+      "area": 1228800,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 12,
+      "image_id": 12,
+      "category_id": 1,
+      "category_name": "car",
+      "category_name_zh": "汽车",
+      "bbox": [
+        0,
+        0,
+        1080,
+        800
+      ],
+      "bbox_format": "xywh",
+      "area": 864000,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 13,
+      "image_id": 13,
+      "category_id": 1,
+      "category_name": "car",
+      "category_name_zh": "汽车",
+      "bbox": [
+        0,
+        0,
+        2048,
+        1536
+      ],
+      "bbox_format": "xywh",
+      "area": 3145728,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 14,
+      "image_id": 14,
+      "category_id": 1,
+      "category_name": "car",
+      "category_name_zh": "汽车",
+      "bbox": [
+        0,
+        0,
+        640,
+        430
+      ],
+      "bbox_format": "xywh",
+      "area": 275200,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 15,
+      "image_id": 15,
+      "category_id": 1,
+      "category_name": "car",
+      "category_name_zh": "汽车",
+      "bbox": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "bbox_format": "xywh",
+      "area": 960000,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 16,
+      "image_id": 16,
+      "category_id": 2,
+      "category_name": "face",
+      "category_name_zh": "人脸",
+      "bbox": [
+        0,
+        0,
+        472,
+        282
+      ],
+      "bbox_format": "xywh",
+      "area": 133104,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 17,
+      "image_id": 17,
+      "category_id": 2,
+      "category_name": "face",
+      "category_name_zh": "人脸",
+      "bbox": [
+        0,
+        0,
+        1440,
+        1944
+      ],
+      "bbox_format": "xywh",
+      "area": 2799360,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 18,
+      "image_id": 18,
+      "category_id": 2,
+      "category_name": "face",
+      "category_name_zh": "人脸",
+      "bbox": [
+        0,
+        0,
+        687,
+        1373
+      ],
+      "bbox_format": "xywh",
+      "area": 943251,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 19,
+      "image_id": 19,
+      "category_id": 3,
+      "category_name": "flower",
+      "category_name_zh": "花草",
+      "bbox": [
+        0,
+        0,
+        1280,
+        960
+      ],
+      "bbox_format": "xywh",
+      "area": 1228800,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 20,
+      "image_id": 20,
+      "category_id": 3,
+      "category_name": "flower",
+      "category_name_zh": "花草",
+      "bbox": [
+        0,
+        0,
+        1280,
+        1418
+      ],
+      "bbox_format": "xywh",
+      "area": 1815040,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    },
+    {
+      "id": 21,
+      "image_id": 21,
+      "category_id": 4,
+      "category_name": "plant",
+      "category_name_zh": "植物/草地",
+      "bbox": [
+        0,
+        0,
+        800,
+        600
+      ],
+      "bbox_format": "xywh",
+      "area": 480000,
+      "annotation_type": "manual_image_level_annotation",
+      "iscrowd": 0,
+      "annotator": "student"
+    }
+  ]
+}

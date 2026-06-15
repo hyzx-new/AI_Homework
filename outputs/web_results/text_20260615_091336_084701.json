@@ -1,0 +1,19 @@
+{
+  "id": "text_20260615_091336_084701",
+  "action": "text",
+  "input": "吗卖麻批",
+  "result": {
+    "text": "吗卖麻批",
+    "label": "middle",
+    "label_zh": "中间",
+    "scores": {
+      "negative": 0.2354,
+      "middle": 0.6027,
+      "positive": 0.1619
+    },
+    "keywords": [
+      "麻批"
+    ],
+    "suggestion": "用户情绪处于中间状态，建议继续询问具体需求，并给出清晰步骤或补充信息。"
+  }
+}

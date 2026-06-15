@@ -1,0 +1,283 @@
+{
+  "items": [
+    {
+      "item_id": "item_001",
+      "title": "人工智能入门微课程",
+      "item_type": "course",
+      "category": "学习",
+      "tags": [
+        "人工智能",
+        "阅读",
+        "职场"
+      ],
+      "description": "适合关注人工智能、阅读的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_002",
+      "title": "Python 编程实战训练",
+      "item_type": "course",
+      "category": "学习",
+      "tags": [
+        "编程",
+        "人工智能",
+        "数据分析"
+      ],
+      "description": "适合关注编程、人工智能的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_003",
+      "title": "机器学习基础路线图",
+      "item_type": "article",
+      "category": "学习",
+      "tags": [
+        "人工智能",
+        "数据分析",
+        "阅读"
+      ],
+      "description": "适合关注人工智能、数据分析的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_004",
+      "title": "数据可视化案例讲解",
+      "item_type": "video",
+      "category": "学习",
+      "tags": [
+        "数据分析",
+        "编程"
+      ],
+      "description": "适合关注数据分析、编程的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_005",
+      "title": "SQL 数据分析练习清单",
+      "item_type": "article",
+      "category": "学习",
+      "tags": [
+        "数据分析",
+        "编程"
+      ],
+      "description": "适合关注数据分析、编程的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_006",
+      "title": "英语口语跟读训练",
+      "item_type": "audio",
+      "category": "学习",
+      "tags": [
+        "英语",
+        "阅读"
+      ],
+      "description": "适合关注英语、阅读的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_007",
+      "title": "面试简历优化清单",
+      "item_type": "article",
+      "category": "职场",
+      "tags": [
+        "职场",
+        "阅读"
+      ],
+      "description": "适合关注职场、阅读的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_008",
+      "title": "AI 工具效率清单",
+      "item_type": "tool",
+      "category": "职场",
+      "tags": [
+        "人工智能",
+        "职场"
+      ],
+      "description": "适合关注人工智能、职场的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_009",
+      "title": "前端项目开发入门",
+      "item_type": "course",
+      "category": "学习",
+      "tags": [
+        "编程",
+        "职场"
+      ],
+      "description": "适合关注编程、职场的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_010",
+      "title": "高分纪录片推荐",
+      "item_type": "video",
+      "category": "影音",
+      "tags": [
+        "电影",
+        "阅读"
+      ],
+      "description": "适合关注电影、阅读的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_011",
+      "title": "晚间放松歌单",
+      "item_type": "playlist",
+      "category": "影音",
+      "tags": [
+        "音乐",
+        "阅读"
+      ],
+      "description": "适合关注音乐、阅读的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_012",
+      "title": "经典电影片单",
+      "item_type": "video",
+      "category": "影音",
+      "tags": [
+        "电影",
+        "音乐"
+      ],
+      "description": "适合关注电影、音乐的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_013",
+      "title": "运动燃脂音乐",
+      "item_type": "playlist",
+      "category": "影音",
+      "tags": [
+        "音乐",
+        "运动"
+      ],
+      "description": "适合关注音乐、运动的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_014",
+      "title": "校园健身计划",
+      "item_type": "article",
+      "category": "生活",
+      "tags": [
+        "运动",
+        "职场"
+      ],
+      "description": "适合关注运动、职场的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_015",
+      "title": "跑步入门装备",
+      "item_type": "product",
+      "category": "购物",
+      "tags": [
+        "运动",
+        "购物"
+      ],
+      "description": "适合关注运动、购物的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_016",
+      "title": "周末城市旅行攻略",
+      "item_type": "article",
+      "category": "生活",
+      "tags": [
+        "旅行",
+        "美食"
+      ],
+      "description": "适合关注旅行、美食的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_017",
+      "title": "通勤背包推荐",
+      "item_type": "product",
+      "category": "购物",
+      "tags": [
+        "购物",
+        "旅行"
+      ],
+      "description": "适合关注购物、旅行的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_018",
+      "title": "学习桌面数码好物",
+      "item_type": "product",
+      "category": "购物",
+      "tags": [
+        "购物",
+        "编程"
+      ],
+      "description": "适合关注购物、编程的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_019",
+      "title": "咖啡与轻食搭配",
+      "item_type": "article",
+      "category": "生活",
+      "tags": [
+        "美食",
+        "阅读"
+      ],
+      "description": "适合关注美食、阅读的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_020",
+      "title": "英文原版书入门",
+      "item_type": "book",
+      "category": "学习",
+      "tags": [
+        "英语",
+        "阅读"
+      ],
+      "description": "适合关注英语、阅读的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_021",
+      "title": "高效时间管理方法",
+      "item_type": "article",
+      "category": "职场",
+      "tags": [
+        "职场",
+        "阅读"
+      ],
+      "description": "适合关注职场、阅读的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_022",
+      "title": "数据报表自动化",
+      "item_type": "video",
+      "category": "学习",
+      "tags": [
+        "数据分析",
+        "职场"
+      ],
+      "description": "适合关注数据分析、职场的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_023",
+      "title": "语音助手使用案例",
+      "item_type": "tool",
+      "category": "学习",
+      "tags": [
+        "人工智能",
+        "职场"
+      ],
+      "description": "适合关注人工智能、职场的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_024",
+      "title": "降噪耳机选购指南",
+      "item_type": "product",
+      "category": "购物",
+      "tags": [
+        "购物",
+        "音乐"
+      ],
+      "description": "适合关注购物、音乐的用户，可根据兴趣文本和历史偏好推荐。"
+    },
+    {
+      "item_id": "item_025",
+      "title": "办公自动化脚本实践",
+      "item_type": "course",
+      "category": "职场",
+      "tags": [
+        "编程",
+        "职场",
+        "数据分析"
+      ],
+      "description": "适合关注编程、职场的用户，可根据兴趣文本和历史偏好推荐。"
+    }
+  ]
+}

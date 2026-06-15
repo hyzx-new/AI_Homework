@@ -1,0 +1,61 @@
+{
+  "source_image": "data\\images\\animal_dog.jpg",
+  "annotated_image": "outputs\\image_results\\demo_image_20260613_155232_394279_animal_dog_annotated.jpg",
+  "result": {
+    "image": "animal_dog.jpg",
+    "width": 1280,
+    "height": 853,
+    "detections": [
+      {
+        "category": "dog",
+        "name_zh": "狗",
+        "confidence": 0.9886,
+        "bbox": [
+          483,
+          64,
+          791,
+          599
+        ],
+        "source": "opencv_mobilenetssd_dog"
+      }
+    ],
+    "classification_top5": [
+      {
+        "label": "Blenheim spaniel",
+        "confidence": 0.7865
+      },
+      {
+        "label": "Brittany spaniel",
+        "confidence": 0.0836
+      },
+      {
+        "label": "Cardigan, Cardigan Welsh corgi",
+        "confidence": 0.0436
+      },
+      {
+        "label": "beagle",
+        "confidence": 0.012
+      },
+      {
+        "label": "Pembroke, Pembroke Welsh corgi",
+        "confidence": 0.0119
+      }
+    ],
+    "final_labels": [
+      {
+        "category": "dog",
+        "name_zh": "狗",
+        "confidence": 0.9886,
+        "source": "opencv_mobilenetssd_dog",
+        "raw_label": "dog"
+      },
+      {
+        "category": "car",
+        "name_zh": "汽车",
+        "confidence": 0.0436,
+        "source": "squeezenet_classification",
+        "raw_label": "Cardigan, Cardigan Welsh corgi"
+      }
+    ]
+  }
+}

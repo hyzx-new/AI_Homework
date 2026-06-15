@@ -1,0 +1,75 @@
+{
+  "project_name": "智能综合助手",
+  "generated_at": "2026-06-15 09:33:36",
+  "student": {
+    "class_or_serial": "序号",
+    "name": "姓名",
+    "student_id": "学号"
+  },
+  "features": [
+    "图像识别",
+    "文本处理",
+    "语音交互",
+    "智能推荐",
+    "联网搜索"
+  ],
+  "datasets": {
+    "image_count": 21,
+    "image_annotation_count": 21,
+    "image_categories": [
+      "人脸",
+      "兔子",
+      "松鼠",
+      "植物/草地",
+      "汽车",
+      "狗",
+      "猫",
+      "花草"
+    ],
+    "text_record_count": 300,
+    "text_label_distribution": {
+      "中间": 100,
+      "正向": 100,
+      "负向": 100
+    },
+    "voice_record_count": 240,
+    "voice_intent_distribution": {
+      "功能咨询": 20,
+      "图像识别指令": 40,
+      "文本处理指令": 40,
+      "智能推荐指令": 40,
+      "未明确意图": 20,
+      "结果咨询": 20,
+      "语音交互指令": 20,
+      "重复播报": 20,
+      "问候交流": 20
+    },
+    "voice_speech_act_distribution": {
+      "其他": 40,
+      "否定": 8,
+      "指令": 88,
+      "疑问": 88,
+      "肯定": 16
+    },
+    "recommendation_user_count": 12,
+    "recommendation_item_count": 25,
+    "recommendation_interaction_count": 300
+  },
+  "annotation_files": [
+    "annotations/image_annotations.json",
+    "annotations/text_annotations.json",
+    "annotations/voice_annotations.json",
+    "annotations/recommendation_annotations.json",
+    "annotations/dataset_annotations.json"
+  ],
+  "web_url": "http://127.0.0.1:5004",
+  "main_files": [
+    "web_app.py",
+    "templates/index.html",
+    "src/image_recognition.py",
+    "src/text_processing.py",
+    "src/voice_interaction.py",
+    "src/recommender.py",
+    "src/web_search.py"
+  ]
+}

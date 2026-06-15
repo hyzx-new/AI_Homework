@@ -1,0 +1,19 @@
+{
+  "id": "text_20260615_093603_119046",
+  "action": "text",
+  "input": "你好",
+  "result": {
+    "text": "你好",
+    "label": "middle",
+    "label_zh": "中间",
+    "scores": {
+      "negative": 0.2646,
+      "middle": 0.5099,
+      "positive": 0.2256
+    },
+    "keywords": [
+      "你好"
+    ],
+    "suggestion": "用户情绪处于中间状态，建议继续询问具体需求，并给出清晰步骤或补充信息。"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "image_20260615_091259_015659",
+  "source_name": "car7.jpg",
+  "input_image": "data/images/car7.jpg",
+  "annotated_image": "outputs/image_results/image_20260615_091259_015659_annotated.jpg",
+  "recognition_result": {
+    "image": "car7.jpg",
+    "width": 1422,
+    "height": 800,
+    "detections": [
+      {
+        "category": "car",
+        "name_zh": "汽车",
+        "confidence": 1.0,
+        "bbox": [
+          176,
+          225,
+          1042,
+          401
+        ],
+        "source": "opencv_mobilenetssd_car"
+      }
+    ],
+    "classification_top5": [
+      {
+        "label": "sports car, sport car",
+        "confidence": 0.4851
+      },
+      {
+        "label": "grille, radiator grille",
+        "confidence": 0.1531
+      },
+      {
+        "label": "car wheel",
+        "confidence": 0.0695
+      },
+      {
+        "label": "racer, race car, racing car",
+        "confidence": 0.0677
+      },
+      {
+        "label": "beach wagon, station wagon, wagon, estate car, beach waggon, station waggon, waggon",
+        "confidence": 0.0545
+      }
+    ],
+    "final_labels": [
+      {
+        "category": "car",
+        "name_zh": "汽车",
+        "confidence": 1.0,
+        "source": "opencv_mobilenetssd_car",
+        "raw_label": "car"
+      }
+    ]
+  }
+}

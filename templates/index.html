@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>智能综合助手</title>
+  <style>
+    :root {
+      --bg: #edf1f3;
+      --surface: #ffffff;
+      --text: #1f2933;
+      --muted: #667085;
+      --line: #d6dde4;
+      --brand: #1f6f8b;
+      --brand-dark: #155473;
+      --green: #217a56;
+      --red: #b54744;
+      --blue: #2868a8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Microsoft YaHei", "Segoe UI", Arial, sans-serif;
+      letter-spacing: 0;
+    }
+    .shell { width: min(1320px, calc(100vw - 32px)); margin: 0 auto; padding: 22px 0; }
+    .topbar { display: flex; justify-content: space-between; gap: 16px; align-items: center; margin-bottom: 18px; }
+    .brand { display: flex; gap: 12px; align-items: center; }
+    .mark { width: 42px; height: 42px; border-radius: 8px; display: grid; place-items: center; background: var(--brand); color: #fff; font-weight: 800; }
+    h1 { margin: 0; font-size: clamp(22px, 3vw, 30px); }
+    .status { color: var(--muted); font-size: 14px; display: flex; align-items: center; gap: 8px; }
+    .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--green); }
+    .workspace { display: grid; grid-template-columns: 440px 1fr; gap: 18px; align-items: start; }
+    .stack { display: grid; gap: 16px; }
+    .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 8px 24px rgba(31, 41, 51, .06); }
+    .panel-head { padding: 14px 18px; border-bottom: 1px solid var(--line); font-weight: 700; display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+    .panel-body { padding: 18px; }
+    textarea, select, input[type="file"], input[type="search"] {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 12px;
+      font: inherit;
+      background: #fbfcfd;
+      color: var(--text);
+      outline: none;
+    }
+    textarea { min-height: 118px; resize: vertical; line-height: 1.55; }
+    input[type="search"] { min-height: 44px; }
+    select { min-height: 44px; margin: 8px 0 10px; }
+    textarea:focus, select:focus, input[type="search"]:focus { border-color: var(--brand); box-shadow: 0 0 0 3px rgba(31, 111, 139, .13); background: #fff; }
+    .field-label { display: block; color: var(--muted); font-size: 13px; margin: 0 0 6px; }
+    .actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+    button, .secondary {
+      min-height: 42px;
+      border-radius: 6px;
+      padding: 10px 12px;
+      font-size: 15px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    button { border: 0; background: var(--brand); color: #fff; }
+    button:hover { background: var(--brand-dark); }
+    button.secondary, .secondary { border: 1px solid var(--line); background: #fff; color: var(--text); text-decoration: none; display: grid; place-items: center; }
+    button.listening { background: var(--green); }
+    .flash { margin-bottom: 12px; padding: 10px 12px; border-radius: 6px; background: #fff4e6; color: #8a4b12; border: 1px solid #edc28e; }
+    .small { color: var(--muted); font-size: 13px; line-height: 1.6; }
+    .metric { border: 1px solid var(--line); border-radius: 8px; padding: 13px; background: #fbfcfd; }
+    .metric + .metric { margin-top: 12px; }
+    .metric-label { color: var(--muted); font-size: 13px; margin-bottom: 6px; }
+    .metric-value { font-weight: 700; line-height: 1.65; overflow-wrap: anywhere; }
+    .pill { display: inline-flex; border-radius: 999px; padding: 7px 10px; background: #e7f2f8; color: #155473; line-height: 1; font-size: 14px; margin: 0 6px 8px 0; }
+    .intent { background: var(--green); color: #fff; font-weight: 700; }
+    .positive { background: var(--green); color: #fff; }
+    .negative { background: var(--red); color: #fff; }
+    .middle { background: var(--blue); color: #fff; }
+    .image-preview { width: 100%; border-radius: 8px; border: 1px solid var(--line); background: #f7f9fb; display: block; }
+    .image-grid { display: grid; grid-template-columns: minmax(240px, 1fr) minmax(240px, 1fr); gap: 12px; }
+    .recommend-grid { display: grid; grid-template-columns: repeat(2, minmax(260px, 1fr)); gap: 12px; }
+    .recommend-card { border: 1px solid var(--line); border-radius: 8px; padding: 14px; background: #fbfcfd; }
+    .recommend-title { font-weight: 700; margin-bottom: 8px; line-height: 1.45; }
+    .recommend-meta { color: var(--muted); font-size: 13px; margin-bottom: 10px; }
+    .search-list { display: grid; gap: 12px; margin-top: 12px; }
+    .search-card { border: 1px solid var(--line); border-radius: 8px; padding: 14px; background: #fbfcfd; }
+    .search-title { display: inline-block; color: var(--brand-dark); font-weight: 700; line-height: 1.45; text-decoration: none; margin-bottom: 6px; }
+    .search-title:hover { text-decoration: underline; }
+    .search-url { color: var(--green); font-size: 13px; overflow-wrap: anywhere; margin-bottom: 8px; }
+    .score-list { display: grid; gap: 9px; }
+    .score-head { display: flex; justify-content: space-between; color: var(--muted); font-size: 13px; }
+    .bar { height: 9px; border-radius: 999px; background: #e3e9ee; overflow: hidden; }
+    .fill { height: 100%; width: calc(var(--score) * 100%); background: var(--brand); }
+    .empty { min-height: 420px; display: grid; place-items: center; color: var(--muted); text-align: center; }
+    @media (max-width: 1050px) {
+      .workspace, .image-grid, .recommend-grid { grid-template-columns: 1fr; }
+      .topbar { align-items: flex-start; flex-direction: column; }
+      .actions { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="mark">AI</div>
+        <h1>智能综合助手</h1>
+      </div>
+      <div class="status"><span class="dot"></span><span>图像识别 / 文本处理 / 语音交互 / 智能推荐 / 联网搜索</span></div>
+    </header>
+
+    <section class="workspace">
+      <aside class="stack">
+        <section class="panel">
+          <div class="panel-head">图像识别</div>
+          <div class="panel-body">
+            {% with messages = get_flashed_messages() %}
+              {% if messages %}
+                {% for message in messages %}<div class="flash">{{ message }}</div>{% endfor %}
+              {% endif %}
+            {% endwith %}
+            <form method="post" enctype="multipart/form-data">
+              <input type="hidden" name="action" value="image">
+              <label class="field-label">上传图片</label>
+              <input type="file" name="image" accept=".jpg,.jpeg,.png,.bmp,image/*">
+              <label class="field-label" style="margin-top:12px;">或选择示例真实图片</label>
+              <select name="sample_image">
+                <option value="">不使用示例图片</option>
+                {% for sample in sample_images %}
+                  <option value="{{ sample.file_name }}" {% if selected_sample == sample.file_name %}selected{% endif %}>
+                    {{ sample.title }} - {{ sample.file_name }}
+                  </option>
+                {% endfor %}
+              </select>
+              <div class="actions"><button type="submit">开始识别</button><a class="secondary" href="{{ url_for('index') }}">清空</a></div>
+            </form>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">文本处理</div>
+          <div class="panel-body">
+            <form method="post">
+              <input type="hidden" name="action" value="text">
+              <textarea name="text" maxlength="800" required>{{ text_input or "这个综合助手还行，我想看看图像识别和语音转文字效果怎么样。" }}</textarea>
+              <div class="actions"><button type="submit">分析文本</button><a class="secondary" href="{{ url_for('index') }}">清空</a></div>
+            </form>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head"><span>语音交互</span><span id="speechStatus" class="small">待录音</span></div>
+          <div class="panel-body">
+            <form method="post">
+              <input type="hidden" name="action" value="voice">
+              <textarea id="commandBox" name="command" maxlength="800" required>{{ command_input or "帮我识别图片，并判断这句话是疑问还是指令。" }}</textarea>
+              <div class="actions">
+                <button type="button" id="startRecord">录音识别</button>
+                <button type="button" class="secondary" id="stopRecord">停止/转文字</button>
+                <button type="button" class="secondary" id="startBrowserSpeech">浏览器识别</button>
+                <button type="submit">分析语音</button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">智能推荐</div>
+          <div class="panel-body">
+            <form method="post">
+              <input type="hidden" name="action" value="recommend">
+              <select name="user_id">
+                {% for user in users %}
+                  <option value="{{ user.user_id }}" {% if user.user_id == selected_user %}selected{% endif %}>{{ user.name }}：{{ user.preferred_tags | join("、") }}</option>
+                {% endfor %}
+              </select>
+              <textarea name="interest" maxlength="500">{{ interest_input or "我想学习人工智能和 Python 编程，也想了解数据分析。" }}</textarea>
+              <div class="actions"><button type="submit">生成推荐</button><a class="secondary" href="{{ url_for('index') }}">清空</a></div>
+            </form>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">联网搜索</div>
+          <div class="panel-body">
+            <form method="post">
+              <input type="hidden" name="action" value="search">
+              <label class="field-label">搜索关键词</label>
+              <input type="search" name="query" maxlength="200" required value="{{ search_input or '' }}" placeholder="输入要查询的新闻、知识点或问题">
+              <div class="actions"><button type="submit">联网搜索</button><a class="secondary" href="{{ url_for('index') }}">清空</a></div>
+            </form>
+          </div>
+        </section>
+      </aside>
+
+      <section class="stack">
+        {% if image_result %}
+          <section class="panel">
+            <div class="panel-head">图像识别结果</div>
+            <div class="panel-body">
+              <div class="metric"><div class="metric-label">图片文件</div><div class="metric-value">{{ image_result.source_name }}，尺寸 {{ image_result.width }} × {{ image_result.height }}</div></div>
+              <div class="metric"><div class="metric-label">主要类别</div><div>{% for item in image_result.labels %}<span class="pill intent">{{ item.name_zh }} {{ "%.2f"|format(item.confidence) }}</span>{% endfor %}</div></div>
+              <div class="image-grid" style="margin-top:12px;">
+                {% if image_result.input_url %}<div><div class="metric-label">原图</div><img class="image-preview" src="{{ image_result.input_url }}" alt="原图"></div>{% endif %}
+                <div><div class="metric-label">标注图</div><img class="image-preview" src="{{ image_result.annotated_url }}" alt="标注图"></div>
+              </div>
+              <div class="metric"><div class="metric-label">检测框</div><div>{% for det in image_result.detections %}<span class="pill">{{ det.name_zh }} {{ "%.2f"|format(det.confidence) }}</span>{% else %}<span class="pill">无稳定检测框，使用整图分类结果</span>{% endfor %}</div></div>
+              <div class="metric"><div class="metric-label">JSON 结果</div><div class="metric-value">{{ image_result.json_path }}</div></div>
+            </div>
+          </section>
+        {% endif %}
+
+        {% if text_result %}
+          <section class="panel">
+            <div class="panel-head">文本处理结果</div>
+            <div class="panel-body">
+              <div class="metric"><div class="metric-label">输入文本</div><div class="metric-value">{{ text_result.text }}</div></div>
+              <div class="metric"><div class="metric-label">情绪判断</div><div><span class="pill {{ text_result.label }}">{{ text_result.label_zh }}</span></div></div>
+              <div class="metric"><div class="metric-label">关键词</div><div>{% for word in text_result.keywords %}<span class="pill">{{ word }}</span>{% endfor %}</div></div>
+              <div class="metric"><div class="metric-label">处理建议</div><div class="metric-value">{{ text_result.suggestion }}</div></div>
+              <div class="metric"><div class="metric-label">分类分数</div><div class="score-list">{% for name, value in text_result.scores.items() %}<div><div class="score-head"><span>{{ name }}</span><span>{{ "%.2f"|format(value) }}</span></div><div class="bar"><div class="fill" style="--score: {{ value }}"></div></div></div>{% endfor %}</div></div>
+            </div>
+          </section>
+        {% endif %}
+
+        {% if voice_result %}
+          <section class="panel">
+            <div class="panel-head"><span>语音理解结果</span><button type="button" class="secondary" id="speakReply" data-reply="{{ voice_result.reply }}">朗读结果</button></div>
+            <div class="panel-body">
+              <div class="metric"><div class="metric-label">语音转写</div><div class="metric-value">{{ voice_result.transcript }}</div></div>
+              <div class="metric"><div class="metric-label">识别意图</div><div class="metric-value"><span class="pill intent">{{ voice_result.intent_zh }}</span> 置信度 {{ "%.2f"|format(voice_result.confidence) }}</div></div>
+              <div class="metric"><div class="metric-label">语句类型</div><div class="metric-value"><span class="pill intent">{{ voice_result.speech_act_zh }}</span></div></div>
+              <div class="metric"><div class="metric-label">功能领域</div><div>{% for topic in voice_result.topics %}<span class="pill">{{ topic }}</span>{% else %}<span class="pill">未指定</span>{% endfor %}</div></div>
+              <div class="metric"><div class="metric-label">关键词</div><div>{% for word in voice_result.keywords %}<span class="pill">{{ word }}</span>{% endfor %}</div></div>
+              <div class="metric"><div class="metric-label">助手回复</div><div class="metric-value">{{ voice_result.reply }}</div></div>
+              <div class="metric"><div class="metric-label">语句类型分数</div><div class="score-list">{% for name, value in voice_result.speech_act_scores.items() %}<div><div class="score-head"><span>{{ name }}</span><span>{{ "%.2f"|format(value) }}</span></div><div class="bar"><div class="fill" style="--score: {{ value }}"></div></div></div>{% endfor %}</div></div>
+            </div>
+          </section>
+        {% endif %}
+
+        {% if recommendation_result %}
+          <section class="panel">
+            <div class="panel-head">智能推荐结果</div>
+            <div class="panel-body">
+              <div class="metric"><div class="metric-label">推荐关键词</div><div>{% for word in recommendation_result.keywords %}<span class="pill">{{ word }}</span>{% else %}<span class="pill">历史偏好</span>{% endfor %}</div></div>
+              <div class="recommend-grid" style="margin-top:12px;">
+                {% for item in recommendation_result.recommendations %}
+                  <article class="recommend-card">
+                    <div class="recommend-title">{{ item.title }}</div>
+                    <div class="recommend-meta">{{ item.item_type }} / {{ item.category }} / 分数 {{ "%.2f"|format(item.score) }}</div>
+                    <div>{% for tag in item.tags %}<span class="pill">{{ tag }}</span>{% endfor %}</div>
+                    <p class="small">{{ item.reason }}</p>
+                    <p class="small">{{ item.description }}</p>
+                  </article>
+                {% endfor %}
+              </div>
+            </div>
+          </section>
+        {% endif %}
+
+        {% if search_result %}
+          <section class="panel">
+            <div class="panel-head">联网搜索结果</div>
+            <div class="panel-body">
+              <div class="metric">
+                <div class="metric-label">搜索信息</div>
+                <div class="metric-value">{{ search_result.query }}{% if search_result.provider %}，来源 {{ search_result.provider }}{% endif %}，时间 {{ search_result.searched_at }}</div>
+              </div>
+              {% if search_result.ok and search_result.results %}
+                <div class="search-list">
+                  {% for item in search_result.results %}
+                    <article class="search-card">
+                      <a class="search-title" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.title }}</a>
+                      <div class="search-url">{{ item.url }}</div>
+                      <p class="small">{{ item.snippet or "暂无摘要" }}</p>
+                    </article>
+                  {% endfor %}
+                </div>
+              {% else %}
+                <div class="metric"><div class="metric-label">搜索状态</div><div class="metric-value">{{ search_result.error }}</div></div>
+              {% endif %}
+            </div>
+          </section>
+        {% endif %}
+
+        {% if not image_result and not text_result and not voice_result and not recommendation_result and not search_result %}
+          <section class="panel"><div class="empty">等待选择功能并提交内容</div></section>
+        {% endif %}
+      </section>
+    </section>
+  </main>
+
+  <script>
+    const commandBox = document.getElementById("commandBox");
+    const statusText = document.getElementById("speechStatus");
+    const startRecord = document.getElementById("startRecord");
+    const stopRecord = document.getElementById("stopRecord");
+    const startBrowserSpeech = document.getElementById("startBrowserSpeech");
+    const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+    let recognition = null;
+    let finalTranscript = "";
+    let localAudioContext = null;
+    let localStream = null;
+    let localSource = null;
+    let localProcessor = null;
+    let localGain = null;
+    let localRecording = false;
+    let audioChunks = [];
+    let audioLength = 0;
+
+    if (SpeechRecognition) {
+      recognition = new SpeechRecognition();
+      recognition.lang = "zh-CN";
+      recognition.continuous = true;
+      recognition.interimResults = true;
+      recognition.onstart = () => {
+        finalTranscript = "";
+        commandBox.value = "";
+        commandBox.focus();
+        statusText.textContent = "浏览器识别中";
+        startBrowserSpeech.classList.add("listening");
+      };
+      recognition.onend = () => {
+        statusText.textContent = commandBox.value.trim() ? "已转为文字" : "浏览器识别结束";
+        startBrowserSpeech.classList.remove("listening");
+      };
+      recognition.onerror = (event) => {
+        statusText.textContent = "浏览器识别失败：" + event.error;
+        startBrowserSpeech.classList.remove("listening");
+      };
+      recognition.onresult = (event) => {
+        let interimTranscript = "";
+        for (let i = event.resultIndex; i < event.results.length; i++) {
+          const text = event.results[i][0].transcript;
+          if (event.results[i].isFinal) finalTranscript += text;
+          else interimTranscript += text;
+        }
+        commandBox.value = (finalTranscript + interimTranscript).trim();
+      };
+    } else {
+      startBrowserSpeech.disabled = true;
+    }
+
+    startBrowserSpeech.addEventListener("click", () => {
+      if (!recognition) return;
+      try { recognition.start(); } catch (error) { statusText.textContent = "浏览器识别已在运行"; }
+    });
+
+    startRecord.addEventListener("click", async () => {
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        statusText.textContent = "当前浏览器不能录音";
+        return;
+      }
+      try {
+        if (recognition) { try { recognition.stop(); } catch (error) {} }
+        audioChunks = [];
+        audioLength = 0;
+        commandBox.value = "";
+        commandBox.focus();
+        localStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        localAudioContext = new (window.AudioContext || window.webkitAudioContext)();
+        localSource = localAudioContext.createMediaStreamSource(localStream);
+        localProcessor = localAudioContext.createScriptProcessor(4096, 1, 1);
+        localGain = localAudioContext.createGain();
+        localGain.gain.value = 0;
+        localProcessor.onaudioprocess = (event) => {
+          const channel = event.inputBuffer.getChannelData(0);
+          audioChunks.push(new Float32Array(channel));
+          audioLength += channel.length;
+        };
+        localSource.connect(localProcessor);
+        localProcessor.connect(localGain);
+        localGain.connect(localAudioContext.destination);
+        localRecording = true;
+        startRecord.classList.add("listening");
+        statusText.textContent = "正在录音";
+      } catch (error) {
+        statusText.textContent = "录音失败：" + error.message;
+        cleanupLocalRecorder();
+      }
+    });
+
+    stopRecord.addEventListener("click", async () => {
+      if (localRecording) {
+        await stopLocalRecordAndTranscribe();
+        return;
+      }
+      if (recognition) { try { recognition.stop(); } catch (error) {} }
+    });
+
+    async function stopLocalRecordAndTranscribe() {
+      const inputSampleRate = localAudioContext ? localAudioContext.sampleRate : 44100;
+      localRecording = false;
+      startRecord.classList.remove("listening");
+      statusText.textContent = "正在转文字";
+      cleanupLocalRecorder();
+      if (audioLength < inputSampleRate * 0.4) {
+        statusText.textContent = "录音太短，请重新录音";
+        return;
+      }
+      try {
+        const audioData = flattenAudio(audioChunks, audioLength);
+        const downsampled = downsampleBuffer(audioData, inputSampleRate, 16000);
+        const wavBlob = encodeWav(downsampled, 16000);
+        const formData = new FormData();
+        formData.append("audio", wavBlob, "recording.wav");
+        const response = await fetch("/api/transcribe", { method: "POST", body: formData });
+        const result = await response.json();
+        if (!response.ok || !result.ok) throw new Error(result.error || "语音识别失败");
+        if (result.text) {
+          commandBox.value = result.text;
+          statusText.textContent = "已转为文字";
+        } else {
+          statusText.textContent = "未识别到文字，请重新录音";
+        }
+      } catch (error) {
+        statusText.textContent = "转文字失败：" + error.message;
+      } finally {
+        audioChunks = [];
+        audioLength = 0;
+      }
+    }
+
+    function cleanupLocalRecorder() {
+      if (localProcessor) {
+        localProcessor.disconnect();
+        localProcessor.onaudioprocess = null;
+      }
+      if (localSource) localSource.disconnect();
+      if (localGain) localGain.disconnect();
+      if (localStream) localStream.getTracks().forEach((track) => track.stop());
+      if (localAudioContext && localAudioContext.state !== "closed") localAudioContext.close();
+      localProcessor = null;
+      localSource = null;
+      localGain = null;
+      localStream = null;
+      localAudioContext = null;
+      startRecord.classList.remove("listening");
+    }
+
+    function flattenAudio(chunks, length) {
+      const result = new Float32Array(length);
+      let offset = 0;
+      chunks.forEach((chunk) => { result.set(chunk, offset); offset += chunk.length; });
+      return result;
+    }
+
+    function downsampleBuffer(buffer, inputSampleRate, outputSampleRate) {
+      if (outputSampleRate === inputSampleRate) return buffer;
+      const ratio = inputSampleRate / outputSampleRate;
+      const newLength = Math.round(buffer.length / ratio);
+      const result = new Float32Array(newLength);
+      let offsetBuffer = 0;
+      for (let i = 0; i < result.length; i++) {
+        const nextOffsetBuffer = Math.round((i + 1) * ratio);
+        let accumulator = 0;
+        let count = 0;
+        for (let j = offsetBuffer; j < nextOffsetBuffer && j < buffer.length; j++) {
+          accumulator += buffer[j];
+          count++;
+        }
+        result[i] = count ? accumulator / count : 0;
+        offsetBuffer = nextOffsetBuffer;
+      }
+      return result;
+    }
+
+    function encodeWav(samples, sampleRate) {
+      const buffer = new ArrayBuffer(44 + samples.length * 2);
+      const view = new DataView(buffer);
+      writeString(view, 0, "RIFF");
+      view.setUint32(4, 36 + samples.length * 2, true);
+      writeString(view, 8, "WAVE");
+      writeString(view, 12, "fmt ");
+      view.setUint32(16, 16, true);
+      view.setUint16(20, 1, true);
+      view.setUint16(22, 1, true);
+      view.setUint32(24, sampleRate, true);
+      view.setUint32(28, sampleRate * 2, true);
+      view.setUint16(32, 2, true);
+      view.setUint16(34, 16, true);
+      writeString(view, 36, "data");
+      view.setUint32(40, samples.length * 2, true);
+      let offset = 44;
+      for (let i = 0; i < samples.length; i++) {
+        const sample = Math.max(-1, Math.min(1, samples[i]));
+        view.setInt16(offset, sample < 0 ? sample * 0x8000 : sample * 0x7fff, true);
+        offset += 2;
+      }
+      return new Blob([view], { type: "audio/wav" });
+    }
+
+    function writeString(view, offset, string) {
+      for (let i = 0; i < string.length; i++) view.setUint8(offset + i, string.charCodeAt(i));
+    }
+
+    const speakButton = document.getElementById("speakReply");
+    if (speakButton && window.speechSynthesis) {
+      speakButton.addEventListener("click", () => {
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(speakButton.dataset.reply || "");
+        utterance.lang = "zh-CN";
+        window.speechSynthesis.speak(utterance);
+      });
+    }
+  </script>
+</body>
+</html>

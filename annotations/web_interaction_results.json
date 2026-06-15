@@ -1,0 +1,1503 @@
+{
+  "project": "智能综合助手",
+  "records": [
+    {
+      "id": "image_20260613_155533_540897",
+      "action": "image",
+      "source_name": "car_road_01.jpg",
+      "input_image": "data/images/car_road_01.jpg",
+      "annotated_image": "outputs/image_results/image_20260613_155533_540897_annotated.jpg",
+      "recognition_result": {
+        "image": "car_road_01.jpg",
+        "width": 2048,
+        "height": 1536,
+        "detections": [
+          {
+            "category": "car",
+            "name_zh": "汽车",
+            "confidence": 1.0,
+            "bbox": [
+              537,
+              55,
+              861,
+              790
+            ],
+            "source": "opencv_mobilenetssd_car"
+          }
+        ],
+        "classification_top5": [
+          {
+            "label": "dishwasher, dish washer, dishwashing machine",
+            "confidence": 0.2473
+          },
+          {
+            "label": "mousetrap",
+            "confidence": 0.1078
+          },
+          {
+            "label": "soap dispenser",
+            "confidence": 0.0302
+          },
+          {
+            "label": "ashcan, trash can, garbage can, wastebin, ash bin, ash-bin, ashbin, dustbin, trash barrel, trash bin",
+            "confidence": 0.0277
+          },
+          {
+            "label": "scale, weighing machine",
+            "confidence": 0.0274
+          }
+        ],
+        "final_labels": [
+          {
+            "category": "car",
+            "name_zh": "汽车",
+            "confidence": 1.0,
+            "source": "opencv_mobilenetssd_car",
+            "raw_label": "car"
+          }
+        ]
+      }
+    },
+    {
+      "id": "text_20260613_155533_598391",
+      "action": "text",
+      "input": "哈哈哈",
+      "result": {
+        "text": "哈哈哈",
+        "label": "positive",
+        "label_zh": "正向",
+        "scores": {
+          "negative": 0.0772,
+          "middle": 0.1976,
+          "positive": 0.7252
+        },
+        "keywords": [
+          "哈哈哈"
+        ],
+        "suggestion": "用户情绪较积极，可以确认满意点，并继续推荐相关服务或内容。"
+      }
+    },
+    {
+      "id": "voice_20260613_155533_636250",
+      "action": "voice",
+      "input": "这是不是汽车？",
+      "result": {
+        "transcript": "这是不是汽车？",
+        "intent": "image_recognition",
+        "intent_zh": "图像识别指令",
+        "confidence": 1.0,
+        "speech_act": "question",
+        "speech_act_zh": "疑问",
+        "keywords": [
+          "是不是",
+          "汽车"
+        ],
+        "topics": [
+          "图像识别"
+        ],
+        "slots": {
+          "功能领域": "图像识别",
+          "图像目标": "汽车"
+        },
+        "reply": "已识别为图像识别相关语音，请在图像识别区域上传图片或选择示例图片。",
+        "speech_act_scores": {
+          "疑问": 0.7234,
+          "肯定": 0.4262,
+          "否定": 0.5047,
+          "指令": 0.0224,
+          "感叹": 0.0224,
+          "其他": 0.1009
+        },
+        "scores": {
+          "图像识别指令": 1.0,
+          "文本处理指令": 0.1572,
+          "智能推荐指令": 0.0662,
+          "语音交互指令": 0.0662,
+          "结果咨询": 0.0662,
+          "问候交流": 0.0662,
+          "重复播报": 0.0662,
+          "功能咨询": 0.0662,
+          "未明确意图": 0.1489
+        }
+      }
+    },
+    {
+      "id": "recommendation_20260613_155533_693061",
+      "action": "recommendation",
+      "user_id": "u001",
+      "interest": "我想学习人工智能和 Python 编程",
+      "result": {
+        "user_id": "u001",
+        "interest_text": "我想学习人工智能和 Python 编程",
+        "keywords": [
+          "学习",
+          "人工智能",
+          "Python",
+          "编程"
+        ],
+        "recommendations": [
+          {
+            "item_id": "item_022",
+            "title": "数据报表自动化",
+            "item_type": "video",
+            "category": "学习",
+            "tags": [
+              "数据分析",
+              "职场"
+            ],
+            "description": "适合关注数据分析、职场的用户，可根据兴趣文本和历史偏好推荐。",
+            "score": 0.9994,
+            "reason": "匹配兴趣：数据分析、职场"
+          },
+          {
+            "item_id": "item_002",
+            "title": "Python 编程实战训练",
+            "item_type": "course",
+            "category": "学习",
+            "tags": [
+              "编程",
+              "人工智能",
+              "数据分析"
+            ],
+            "description": "适合关注编程、人工智能的用户，可根据兴趣文本和历史偏好推荐。",
+            "score": 0.9994,
+            "reason": "匹配兴趣：编程、人工智能、数据分析"
+          },
+          {
+            "item_id": "item_003",
+            "title": "机器学习基础路线图",
+            "item_type": "article",
+            "category": "学习",
+            "tags": [
+              "人工智能",
+              "数据分析",
+              "阅读"
+            ],
+            "description": "适合关注人工智能、数据分析的用户，可根据兴趣文本和历史偏好推荐。",
+            "score": 0.9426,
+            "reason": "匹配兴趣：人工智能、数据分析"
+          },
+          {
+            "item_id": "item_001",
+            "title": "人工智能入门微课程",
+            "item_type": "course",
+            "category": "学习",
+            "tags": [
+              "人工智能",
+              "阅读",
+              "职场"
+            ],
+            "description": "适合关注人工智能、阅读的用户，可根据兴趣文本和历史偏好推荐。",
+            "score": 0.9061,
+            "reason": "匹配兴趣：人工智能、职场"
+          },
+          {
+            "item_id": "item_025",
+            "title": "办公自动化脚本实践",
+            "item_type": "course",
+            "category": "职场",
+            "tags": [
+              "编程",
+              "职场",
+              "数据分析"
+            ],
+            "description": "适合关注编程、职场的用户，可根据兴趣文本和历史偏好推荐。",
+            "score": 0.8656,
+            "reason": "匹配兴趣：编程、职场、数据分析"
+          },
+          {
+            "item_id": "item_005",
+            "title": "SQL 数据分析练习清单",
+            "item_type": "article",
+            "category": "学习",
+            "tags": [
+              "数据分析",
+              "编程"
+            ],
+            "description": "适合关注数据分析、编程的用户，可根据兴趣文本和历史偏好推荐。",
+            "score": 0.8648,
+            "reason": "匹配兴趣：数据分析、编程"
+          }
+        ],
+        "metrics": {
+          "interaction_count": 300.0,
+          "item_count": 25.0,
+          "user_count": 12.0,
+          "training_accuracy": 1.0
+        }
+      }
+    },
+    {
+      "id": "image_20260613_155552_031201",
+      "action": "image",
+      "source_name": "upload_20260613_155551_967167_car8.jpg",
+      "input_image": "outputs/uploads/upload_20260613_155551_967167_car8.jpg",
+      "annotated_image": "outputs/image_results/image_20260613_155552_031201_annotated.jpg",
+      "recognition_result": {
+        "image": "upload_20260613_155551_967167_car8.jpg",
+        "width": 1280,
+        "height": 960,
+        "detections": [
+          {
+            "category": "face",
+            "name_zh": "人脸",
+            "confidence": 0.86,
+            "bbox": [
+              38,
+              352,
+              67,
+              67
+            ],
+            "source": "opencv_haar_face"
+          }
+        ],
+        "classification_top5": [
+          {
+            "label": "remote control, remote",
+            "confidence": 0.4446
+          },
+          {
+            "label": "joystick",
+            "confidence": 0.1966
+          },
+          {
+            "label": "cellular telephone, cellular phone, cellphone, cell, mobile phone",
+            "confidence": 0.0414
+          },
+          {
+            "label": "iPod",
+            "confidence": 0.0376
+          },
+          {
+            "label": "scale, weighing machine",
+            "confidence": 0.0228
+          }
+        ],
+        "final_labels": [
+          {
+            "category": "face",
+            "name_zh": "人脸",
+            "confidence": 0.86,
+            "source": "opencv_haar_face",
+            "raw_label": "face"
+          }
+        ]
+      }
+    },
+    {
+      "id": "text_20260613_155603_196779",
+      "action": "text",
+      "input": "这个综合助手还行，我想看看图像识别和语音转文字效果怎么样。",
+      "result": {
+        "text": "这个综合助手还行，我想看看图像识别和语音转文字效果怎么样。",
+        "label": "middle",
+        "label_zh": "中间",
+        "scores": {
+          "negative": 0.0757,
+          "middle": 0.8319,
+          "positive": 0.0924
+        },
+        "keywords": [
+          "综合",
+          "助手",
+          "看看",
+          "图像识别",
+          "语音",
+          "文字效果"
+        ],
+        "suggestion": "用户情绪处于中间状态，建议继续询问具体需求，并给出清晰步骤或补充信息。"
+      }
+    },
+    {
+      "id": "voice_20260613_155649_449143",
+      "action": "voice",
+      "input": "一个好看的科幻电影",
+      "result": {
+        "transcript": "一个好看的科幻电影",
+        "intent": "recommendation",
+        "intent_zh": "智能推荐指令",
+        "confidence": 1.0,
+        "speech_act": "other",
+        "speech_act_zh": "其他",
+        "keywords": [
+          "好看",
+          "科幻电影"
+        ],
+        "topics": [
+          "智能推荐"
+        ],
+        "slots": {
+          "功能领域": "智能推荐",
+          "推荐兴趣": "电影"
+        },
+        "reply": "已识别为智能推荐相关语音，请在智能推荐区域输入兴趣内容并生成推荐。",
+        "speech_act_scores": {
+          "疑问": 0.072,
+          "肯定": 0.072,
+          "否定": 0.072,
+          "指令": 0.072,
+          "感叹": 0.072,
+          "其他": 0.324
+        },
+        "scores": {
+          "图像识别指令": 0.0745,
+          "文本处理指令": 0.0745,
+          "智能推荐指令": 1.0,
+          "语音交互指令": 0.0745,
+          "结果咨询": 0.0745,
+          "问候交流": 0.0745,
+          "重复播报": 0.0745,
+          "功能咨询": 0.0745,
+          "未明确意图": 0.1676
+        }
+      }
+    },
+    {
+      "id": "recommendation_20260613_155658_102282",
+      "action": "recommendation",
+      "user_id": "u012",
+      "interest": "我想学习人工智能和 Python 编程，也想了解数据分析。",
+      "result": {
+        "user_id": "u012",
+        "interest_text": "我想学习人工智能和 Python 编程，也想了解数据分析。",
+        "keywords": [
+          "学习",
+          "人工智能",
+          "Python",
+          "编程",
+          "了解",
+          "数据分析"
+        ],
+        "recommendations": [
+          {
+            "item_id": "item_003",
+            "title": "机器学习基础路线图",
+            "item_type": "article",
+            "category": "学习",
+            "tags": [
+              "人工智能",
+              "数据分析",
+              "阅读"
+            ],
+            "description": "适合关注人工智能、数据分析的用户，可根据兴趣文本和历史偏好推荐。",
+            "score": 0.9593,
+            "reason": "匹配兴趣：人工智能、数据分析、阅读"
+          },
+          {
+            "item_id": "item_010",
+            "title": "高分纪录片推荐",
+            "item_type": "video",
+            "category": "影音",
+            "tags": [
+              "电影",
+              "阅读"
+            ],
+            "description": "适合关注电影、阅读的用户，可根据兴趣文本和历史偏好推荐。",
+            "score": 0.9198,
+            "reason": "匹配兴趣：阅读"
+          },
+          {
+            "item_id": "item_020",
+            "title": "英文原版书入门",
+            "item_type": "book",
+            "category": "学习",
+            "tags": [
+              "英语",
+              "阅读"
+            ],
+            "description": "适合关注英语、阅读的用户，可根据兴趣文本和历史偏好推荐。",
+            "score": 0.9197,
+            "reason": "匹配兴趣：阅读"
+          },
+          {
+            "item_id": "item_013",
+            "title": "运动燃脂音乐",
+            "item_type": "playlist",
+            "category": "影音",
+            "tags": [
+              "音乐",
+              "运动"
+            ],
+            "description": "适合关注音乐、运动的用户，可根据兴趣文本和历史偏好推荐。",
+            "score": 0.9194,
+            "reason": "匹配兴趣：音乐、运动"
+          },
+          {
+            "item_id": "item_019",
+            "title": "咖啡与轻食搭配",
+            "item_type": "article",
+            "category": "生活",
+            "tags": [
+              "美食",
+              "阅读"
+            ],
+            "description": "适合关注美食、阅读的用户，可根据兴趣文本和历史偏好推荐。",
+            "score": 0.8964,
+            "reason": "匹配兴趣：阅读"
+          },
+          {
+            "item_id": "item_022",
+            "title": "数据报表自动化",
+            "item_type": "video",
+            "category": "学习",
+            "tags": [
+              "数据分析",
+              "职场"
+            ],
+            "description": "适合关注数据分析、职场的用户，可根据兴趣文本和历史偏好推荐。",
+            "score": 0.8332,
+            "reason": "匹配兴趣：数据分析"
+          }
+        ],
+        "metrics": {
+          "interaction_count": 300.0,
+          "item_count": 25.0,
+          "user_count": 12.0,
+          "training_accuracy": 1.0
+        }
+      }
+    },
+    {
+      "id": "image_20260613_155705_655683",
+      "action": "image",
+      "source_name": "animal_cat.jpg",
+      "input_image": "data/images/animal_cat.jpg",
+      "annotated_image": "outputs/image_results/image_20260613_155705_655683_annotated.jpg",
+      "recognition_result": {
+        "image": "animal_cat.jpg",
+        "width": 1280,
+        "height": 1278,
+        "detections": [
+          {
+            "category": "cat",
+            "name_zh": "猫",
+            "confidence": 0.9997,
+            "bbox": [
+              3,
+              2,
+              1009,
+              1273
+            ],
+            "source": "opencv_mobilenetssd_cat"
+          }
+        ],
+        "classification_top5": [
+          {
+            "label": "Egyptian cat",
+            "confidence": 0.4226
+          },
+          {
+            "label": "tabby, tabby cat",
+            "confidence": 0.1893
+          },
+          {
+            "label": "plastic bag",
+            "confidence": 0.1126
+          },
+          {
+            "label": "tiger cat",
+            "confidence": 0.1068
+          },
+          {
+            "label": "lynx, catamount",
+            "confidence": 0.0479
+          }
+        ],
+        "final_labels": [
+          {
+            "category": "cat",
+            "name_zh": "猫",
+            "confidence": 0.9997,
+            "source": "opencv_mobilenetssd_cat",
+            "raw_label": "cat"
+          }
+        ]
+      }
+    },
+    {
+      "id": "image_20260613_155711_636810",
+      "action": "image",
+      "source_name": "upload_20260613_155711_583782_car7.jpg",
+      "input_image": "outputs/uploads/upload_20260613_155711_583782_car7.jpg",
+      "annotated_image": "outputs/image_results/image_20260613_155711_636810_annotated.jpg",
+      "recognition_result": {
+        "image": "upload_20260613_155711_583782_car7.jpg",
+        "width": 1422,
+        "height": 800,
+        "detections": [
+          {
+            "category": "car",
+            "name_zh": "汽车",
+            "confidence": 1.0,
+            "bbox": [
+              176,
+              225,
+              1042,
+              401
+            ],
+            "source": "opencv_mobilenetssd_car"
+          }
+        ],
+        "classification_top5": [
+          {
+            "label": "sports car, sport car",
+            "confidence": 0.4851
+          },
+          {
+            "label": "grille, radiator grille",
+            "confidence": 0.1531
+          },
+          {
+            "label": "car wheel",
+            "confidence": 0.0695
+          },
+          {
+            "label": "racer, race car, racing car",
+            "confidence": 0.0677
+          },
+          {
+            "label": "beach wagon, station wagon, wagon, estate car, beach waggon, station waggon, waggon",
+            "confidence": 0.0545
+          }
+        ],
+        "final_labels": [
+          {
+            "category": "car",
+            "name_zh": "汽车",
+            "confidence": 1.0,
+            "source": "opencv_mobilenetssd_car",
+            "raw_label": "car"
+          }
+        ]
+      }
+    },
+    {
+      "id": "image_20260615_091243_836378",
+      "action": "image",
+      "source_name": "upload_20260615_091243_147137_car1.jpg",
+      "input_image": "outputs/uploads/upload_20260615_091243_147137_car1.jpg",
+      "annotated_image": "outputs/image_results/image_20260615_091243_836378_annotated.jpg",
+      "recognition_result": {
+        "image": "upload_20260615_091243_147137_car1.jpg",
+        "width": 2048,
+        "height": 1536,
+        "detections": [
+          {
+            "category": "car",
+            "name_zh": "汽车",
+            "confidence": 1.0,
+            "bbox": [
+              537,
+              55,
+              861,
+              790
+            ],
+            "source": "opencv_mobilenetssd_car"
+          }
+        ],
+        "classification_top5": [
+          {
+            "label": "dishwasher, dish washer, dishwashing machine",
+            "confidence": 0.2473
+          },
+          {
+            "label": "mousetrap",
+            "confidence": 0.1078
+          },
+          {
+            "label": "soap dispenser",
+            "confidence": 0.0302
+          },
+          {
+            "label": "ashcan, trash can, garbage can, wastebin, ash bin, ash-bin, ashbin, dustbin, trash barrel, trash bin",
+            "confidence": 0.0277
+          },
+          {
+            "label": "scale, weighing machine",
+            "confidence": 0.0274
+          }
+        ],
+        "final_labels": [
+          {
+            "category": "car",
+            "name_zh": "汽车",
+            "confidence": 1.0,
+            "source": "opencv_mobilenetssd_car",
+            "raw_label": "car"
+          }
+        ]
+      }
+    },
+    {
+      "id": "image_20260615_091251_026785",
+      "action": "image",
+      "source_name": "car11.jpg",
+      "input_image": "data/images/car11.jpg",
+      "annotated_image": "outputs/image_results/image_20260615_091251_026785_annotated.jpg",
+      "recognition_result": {
+        "image": "car11.jpg",
+        "width": 800,
+        "height": 1422,
+        "detections": [
+          {
+            "category": "car",
+            "name_zh": "汽车",
+            "confidence": 1.0,
+            "bbox": [
+              8,
+              759,
+              746,
+              401
+            ],
+            "source": "opencv_mobilenetssd_car"
+          }
+        ],
+        "classification_top5": [
+          {
+            "label": "cab, hack, taxi, taxicab",
+            "confidence": 0.0898
+          },
+          {
+            "label": "sundial",
+            "confidence": 0.0852
+          },
+          {
+            "label": "convertible",
+            "confidence": 0.0752
+          },
+          {
+            "label": "beach wagon, station wagon, wagon, estate car, beach waggon, station waggon, waggon",
+            "confidence": 0.0595
+          },
+          {
+            "label": "tank, army tank, armored combat vehicle, armoured combat vehicle",
+            "confidence": 0.0552
+          }
+        ],
+        "final_labels": [
+          {
+            "category": "car",
+            "name_zh": "汽车",
+            "confidence": 1.0,
+            "source": "opencv_mobilenetssd_car",
+            "raw_label": "car"
+          }
+        ]
+      }
+    },
+    {
+      "id": "image_20260615_091259_015659",
+      "action": "image",
+      "source_name": "car7.jpg",
+      "input_image": "data/images/car7.jpg",
+      "annotated_image": "outputs/image_results/image_20260615_091259_015659_annotated.jpg",
+      "recognition_result": {
+        "image": "car7.jpg",
+        "width": 1422,
+        "height": 800,
+        "detections": [
+          {
+            "category": "car",
+            "name_zh": "汽车",
+            "confidence": 1.0,
+            "bbox": [
+              176,
+              225,
+              1042,
+              401
+            ],
+            "source": "opencv_mobilenetssd_car"
+          }
+        ],
+        "classification_top5": [
+          {
+            "label": "sports car, sport car",
+            "confidence": 0.4851
+          },
+          {
+            "label": "grille, radiator grille",
+            "confidence": 0.1531
+          },
+          {
+            "label": "car wheel",
+            "confidence": 0.0695
+          },
+          {
+            "label": "racer, race car, racing car",
+            "confidence": 0.0677
+          },
+          {
+            "label": "beach wagon, station wagon, wagon, estate car, beach waggon, station waggon, waggon",
+            "confidence": 0.0545
+          }
+        ],
+        "final_labels": [
+          {
+            "category": "car",
+            "name_zh": "汽车",
+            "confidence": 1.0,
+            "source": "opencv_mobilenetssd_car",
+            "raw_label": "car"
+          }
+        ]
+      }
+    },
+    {
+      "id": "image_20260615_091303_951555",
+      "action": "image",
+      "source_name": "car_road_01.jpg",
+      "input_image": "data/images/car_road_01.jpg",
+      "annotated_image": "outputs/image_results/image_20260615_091303_951555_annotated.jpg",
+      "recognition_result": {
+        "image": "car_road_01.jpg",
+        "width": 2048,
+        "height": 1536,
+        "detections": [
+          {
+            "category": "car",
+            "name_zh": "汽车",
+            "confidence": 1.0,
+            "bbox": [
+              537,
+              55,
+              861,
+              790
+            ],
+            "source": "opencv_mobilenetssd_car"
+          }
+        ],
+        "classification_top5": [
+          {
+            "label": "dishwasher, dish washer, dishwashing machine",
+            "confidence": 0.2473
+          },
+          {
+            "label": "mousetrap",
+            "confidence": 0.1078
+          },
+          {
+            "label": "soap dispenser",
+            "confidence": 0.0302
+          },
+          {
+            "label": "ashcan, trash can, garbage can, wastebin, ash bin, ash-bin, ashbin, dustbin, trash barrel, trash bin",
+            "confidence": 0.0277
+          },
+          {
+            "label": "scale, weighing machine",
+            "confidence": 0.0274
+          }
+        ],
+        "final_labels": [
+          {
+            "category": "car",
+            "name_zh": "汽车",
+            "confidence": 1.0,
+            "source": "opencv_mobilenetssd_car",
+            "raw_label": "car"
+          }
+        ]
+      }
+    },
+    {
+      "id": "image_20260615_091312_822928",
+      "action": "image",
+      "source_name": "face_group_01.jpg",
+      "input_image": "data/images/face_group_01.jpg",
+      "annotated_image": "outputs/image_results/image_20260615_091312_822928_annotated.jpg",
+      "recognition_result": {
+        "image": "face_group_01.jpg",
+        "width": 472,
+        "height": 282,
+        "detections": [
+          {
+            "category": "face",
+            "name_zh": "人脸",
+            "confidence": 0.86,
+            "bbox": [
+              202,
+              23,
+              56,
+              56
+            ],
+            "source": "opencv_haar_face"
+          },
+          {
+            "category": "face",
+            "name_zh": "人脸",
+            "confidence": 0.86,
+            "bbox": [
+              347,
+              57,
+              51,
+              51
+            ],
+            "source": "opencv_haar_face"
+          },
+          {
+            "category": "face",
+            "name_zh": "人脸",
+            "confidence": 0.86,
+            "bbox": [
+              149,
+              49,
+              55,
+              55
+            ],
+            "source": "opencv_haar_face"
+          },
+          {
+            "category": "face",
+            "name_zh": "人脸",
+            "confidence": 0.86,
+            "bbox": [
+              282,
+              64,
+              50,
+              50
+            ],
+            "source": "opencv_haar_face"
+          },
+          {
+            "category": "face",
+            "name_zh": "人脸",
+            "confidence": 0.86,
+            "bbox": [
+              83,
+              69,
+              51,
+              51
+            ],
+            "source": "opencv_haar_face"
+          }
+        ],
+        "classification_top5": [
+          {
+            "label": "lab coat, laboratory coat",
+            "confidence": 0.4708
+          },
+          {
+            "label": "pajama, pyjama, pj's, jammies",
+            "confidence": 0.0906
+          },
+          {
+            "label": "groom, bridegroom",
+            "confidence": 0.0641
+          },
+          {
+            "label": "gown",
+            "confidence": 0.0616
+          },
+          {
+            "label": "hoopskirt, crinoline",
+            "confidence": 0.0575
+          }
+        ],
+        "final_labels": [
+          {
+            "category": "face",
+            "name_zh": "人脸",
+            "confidence": 0.86,
+            "source": "opencv_haar_face",
+            "raw_label": "face"
+          }
+        ]
+      }
+    },
+    {
+      "id": "text_20260615_091319_489085",
+      "action": "text",
+      "input": "这个综合助手还行，我想看看图像识别和语音转文字效果怎么样。",
+      "result": {
+        "text": "这个综合助手还行，我想看看图像识别和语音转文字效果怎么样。",
+        "label": "middle",
+        "label_zh": "中间",
+        "scores": {
+          "negative": 0.0757,
+          "middle": 0.8319,
+          "positive": 0.0924
+        },
+        "keywords": [
+          "综合",
+          "助手",
+          "看看",
+          "图像识别",
+          "语音",
+          "文字效果"
+        ],
+        "suggestion": "用户情绪处于中间状态，建议继续询问具体需求，并给出清晰步骤或补充信息。"
+      }
+    },
+    {
+      "id": "text_20260615_091320_798613",
+      "action": "text",
+      "input": "这个综合助手还行，我想看看图像识别和语音转文字效果怎么样。",
+      "result": {
+        "text": "这个综合助手还行，我想看看图像识别和语音转文字效果怎么样。",
+        "label": "middle",
+        "label_zh": "中间",
+        "scores": {
+          "negative": 0.0757,
+          "middle": 0.8319,
+          "positive": 0.0924
+        },
+        "keywords": [
+          "综合",
+          "助手",
+          "看看",
+          "图像识别",
+          "语音",
+          "文字效果"
+        ],
+        "suggestion": "用户情绪处于中间状态，建议继续询问具体需求，并给出清晰步骤或补充信息。"
+      }
+    },
+    {
+      "id": "text_20260615_091321_013118",
+      "action": "text",
+      "input": "这个综合助手还行，我想看看图像识别和语音转文字效果怎么样。",
+      "result": {
+        "text": "这个综合助手还行，我想看看图像识别和语音转文字效果怎么样。",
+        "label": "middle",
+        "label_zh": "中间",
+        "scores": {
+          "negative": 0.0757,
+          "middle": 0.8319,
+          "positive": 0.0924
+        },
+        "keywords": [
+          "综合",
+          "助手",
+          "看看",
+          "图像识别",
+          "语音",
+          "文字效果"
+        ],
+        "suggestion": "用户情绪处于中间状态，建议继续询问具体需求，并给出清晰步骤或补充信息。"
+      }
+    },
+    {
+      "id": "text_20260615_091336_084701",
+      "action": "text",
+      "input": "吗卖麻批",
+      "result": {
+        "text": "吗卖麻批",
+        "label": "middle",
+        "label_zh": "中间",
+        "scores": {
+          "negative": 0.2354,
+          "middle": 0.6027,
+          "positive": 0.1619
+        },
+        "keywords": [
+          "麻批"
+        ],
+        "suggestion": "用户情绪处于中间状态，建议继续询问具体需求，并给出清晰步骤或补充信息。"
+      }
+    },
+    {
+      "id": "text_20260615_091349_645388",
+      "action": "text",
+      "input": "你有病啊",
+      "result": {
+        "text": "你有病啊",
+        "label": "middle",
+        "label_zh": "中间",
+        "scores": {
+          "negative": 0.1707,
+          "middle": 0.5286,
+          "positive": 0.3007
+        },
+        "keywords": [],
+        "suggestion": "用户情绪处于中间状态，建议继续询问具体需求，并给出清晰步骤或补充信息。"
+      }
+    },
+    {
+      "id": "text_20260615_091414_348935",
+      "action": "text",
+      "input": "你是不是脑袋有问题，有病就去医",
+      "result": {
+        "text": "你是不是脑袋有问题，有病就去医",
+        "label": "middle",
+        "label_zh": "中间",
+        "scores": {
+          "negative": 0.1808,
+          "middle": 0.5751,
+          "positive": 0.2441
+        },
+        "keywords": [
+          "是不是",
+          "脑袋",
+          "问题",
+          "有病"
+        ],
+        "suggestion": "用户情绪处于中间状态，建议继续询问具体需求，并给出清晰步骤或补充信息。"
+      }
+    },
+    {
+      "id": "voice_20260615_091425_557781",
+      "action": "voice",
+      "input": "帮我识别图片，并判断这句话是疑问还是指令。",
+      "result": {
+        "transcript": "帮我识别图片，并判断这句话是疑问还是指令。",
+        "intent": "image_recognition",
+        "intent_zh": "图像识别指令",
+        "confidence": 1.0,
+        "speech_act": "command",
+        "speech_act_zh": "指令",
+        "keywords": [
+          "识别",
+          "图片",
+          "判断",
+          "这句",
+          "疑问",
+          "还是",
+          "指令"
+        ],
+        "topics": [
+          "图像识别"
+        ],
+        "slots": {
+          "功能领域": "图像识别"
+        },
+        "reply": "已识别为图像识别相关语音，请在图像识别区域上传图片或选择示例图片。",
+        "speech_act_scores": {
+          "疑问": 0.0327,
+          "肯定": 0.6218,
+          "否定": 0.0327,
+          "指令": 0.9327,
+          "感叹": 0.0327,
+          "其他": 0.1473
+        },
+        "scores": {
+          "图像识别指令": 1.0,
+          "文本处理指令": 0.3572,
+          "智能推荐指令": 0.0402,
+          "语音交互指令": 0.114,
+          "结果咨询": 0.114,
+          "问候交流": 0.0402,
+          "重复播报": 0.0402,
+          "功能咨询": 0.0402,
+          "未明确意图": 0.0906
+        }
+      }
+    },
+    {
+      "id": "recommendation_20260615_091428_380060",
+      "action": "recommendation",
+      "user_id": "u001",
+      "interest": "我想学习人工智能和 Python 编程，也想了解数据分析。",
+      "result": {
+        "user_id": "u001",
+        "interest_text": "我想学习人工智能和 Python 编程，也想了解数据分析。",
+        "keywords": [
+          "学习",
+          "人工智能",
+          "Python",
+          "编程",
+          "了解",
+          "数据分析"
+        ],
+        "recommendations": [
+          {
+            "item_id": "item_022",
+            "title": "数据报表自动化",
+            "item_type": "video",
+            "category": "学习",
+            "tags": [
+              "数据分析",
+              "职场"
+            ],
+            "description": "适合关注数据分析、职场的用户，可根据兴趣文本和历史偏好推荐。",
+            "score": 0.9994,
+            "reason": "匹配兴趣：数据分析、职场"
+          },
+          {
+            "item_id": "item_002",
+            "title": "Python 编程实战训练",
+            "item_type": "course",
+            "category": "学习",
+            "tags": [
+              "编程",
+              "人工智能",
+              "数据分析"
+            ],
+            "description": "适合关注编程、人工智能的用户，可根据兴趣文本和历史偏好推荐。",
+            "score": 0.9994,
+            "reason": "匹配兴趣：编程、人工智能、数据分析"
+          },
+          {
+            "item_id": "item_003",
+            "title": "机器学习基础路线图",
+            "item_type": "article",
+            "category": "学习",
+            "tags": [
+              "人工智能",
+              "数据分析",
+              "阅读"
+            ],
+            "description": "适合关注人工智能、数据分析的用户，可根据兴趣文本和历史偏好推荐。",
+            "score": 0.9426,
+            "reason": "匹配兴趣：人工智能、数据分析"
+          },
+          {
+            "item_id": "item_001",
+            "title": "人工智能入门微课程",
+            "item_type": "course",
+            "category": "学习",
+            "tags": [
+              "人工智能",
+              "阅读",
+              "职场"
+            ],
+            "description": "适合关注人工智能、阅读的用户，可根据兴趣文本和历史偏好推荐。",
+            "score": 0.9061,
+            "reason": "匹配兴趣：人工智能、职场"
+          },
+          {
+            "item_id": "item_025",
+            "title": "办公自动化脚本实践",
+            "item_type": "course",
+            "category": "职场",
+            "tags": [
+              "编程",
+              "职场",
+              "数据分析"
+            ],
+            "description": "适合关注编程、职场的用户，可根据兴趣文本和历史偏好推荐。",
+            "score": 0.8656,
+            "reason": "匹配兴趣：编程、职场、数据分析"
+          },
+          {
+            "item_id": "item_005",
+            "title": "SQL 数据分析练习清单",
+            "item_type": "article",
+            "category": "学习",
+            "tags": [
+              "数据分析",
+              "编程"
+            ],
+            "description": "适合关注数据分析、编程的用户，可根据兴趣文本和历史偏好推荐。",
+            "score": 0.8648,
+            "reason": "匹配兴趣：数据分析、编程"
+          }
+        ],
+        "metrics": {
+          "interaction_count": 300.0,
+          "item_count": 25.0,
+          "user_count": 12.0,
+          "training_accuracy": 1.0
+        }
+      }
+    },
+    {
+      "id": "text_20260615_091446_397992",
+      "action": "text",
+      "input": "今天天气真好",
+      "result": {
+        "text": "今天天气真好",
+        "label": "middle",
+        "label_zh": "中间",
+        "scores": {
+          "negative": 0.2846,
+          "middle": 0.4138,
+          "positive": 0.3016
+        },
+        "keywords": [
+          "今天天气"
+        ],
+        "suggestion": "用户情绪处于中间状态，建议继续询问具体需求，并给出清晰步骤或补充信息。"
+      }
+    },
+    {
+      "id": "text_20260615_091452_214372",
+      "action": "text",
+      "input": "好开心",
+      "result": {
+        "text": "好开心",
+        "label": "positive",
+        "label_zh": "正向",
+        "scores": {
+          "negative": 0.1473,
+          "middle": 0.2731,
+          "positive": 0.5795
+        },
+        "keywords": [
+          "好开心"
+        ],
+        "suggestion": "用户情绪较积极，可以确认满意点，并继续推荐相关服务或内容。"
+      }
+    },
+    {
+      "id": "text_20260615_091458_366458",
+      "action": "text",
+      "input": "好难过",
+      "result": {
+        "text": "好难过",
+        "label": "negative",
+        "label_zh": "负向",
+        "scores": {
+          "negative": 0.6423,
+          "middle": 0.2069,
+          "positive": 0.1508
+        },
+        "keywords": [
+          "难过"
+        ],
+        "suggestion": "检测到明显不满情绪，建议先安抚用户，再确认问题细节并给出处理方案。"
+      }
+    },
+    {
+      "id": "text_20260615_093556_447019",
+      "action": "text",
+      "input": "傻逼",
+      "result": {
+        "text": "傻逼",
+        "label": "negative",
+        "label_zh": "负向",
+        "scores": {
+          "negative": 0.7269,
+          "middle": 0.2153,
+          "positive": 0.0578
+        },
+        "keywords": [],
+        "suggestion": "检测到明显不满情绪，建议先安抚用户，再确认问题细节并给出处理方案。"
+      }
+    },
+    {
+      "id": "text_20260615_093603_119046",
+      "action": "text",
+      "input": "你好",
+      "result": {
+        "text": "你好",
+        "label": "middle",
+        "label_zh": "中间",
+        "scores": {
+          "negative": 0.2646,
+          "middle": 0.5099,
+          "positive": 0.2256
+        },
+        "keywords": [
+          "你好"
+        ],
+        "suggestion": "用户情绪处于中间状态，建议继续询问具体需求，并给出清晰步骤或补充信息。"
+      }
+    },
+    {
+      "id": "text_20260615_093609_142787",
+      "action": "text",
+      "input": "不错",
+      "result": {
+        "text": "不错",
+        "label": "positive",
+        "label_zh": "正向",
+        "scores": {
+          "negative": 0.2186,
+          "middle": 0.2355,
+          "positive": 0.5459
+        },
+        "keywords": [
+          "不错"
+        ],
+        "suggestion": "用户情绪较积极，可以确认满意点，并继续推荐相关服务或内容。"
+      }
+    },
+    {
+      "id": "search_20260615_093657_250675",
+      "action": "search",
+      "query": "今天天气",
+      "result": {
+        "ok": false,
+        "query": "今天天气",
+        "provider": "",
+        "searched_at": "2026-06-15 09:36:57",
+        "results": [],
+        "error": "联网搜索失败，请检查网络连接后重试。DuckDuckGo: <urlopen error timed out>；Bing: <urlopen error [Errno 11001] getaddrinfo failed>"
+      }
+    },
+    {
+      "id": "search_20260615_093658_451617",
+      "action": "search",
+      "query": "今天天气",
+      "result": {
+        "ok": true,
+        "query": "今天天气",
+        "provider": "Bing",
+        "searched_at": "2026-06-15 09:36:58",
+        "results": [
+          {
+            "title": "海淀天气预报,海淀7天天气预报,海淀15天天气预报,海淀天气查询",
+            "url": "https://www.weather.com.cn/weather/101010200.shtml",
+            "snippet": "1 天前 · 今起三天（6月14日至16日），江南南部、华南一带将维持多雨格局，部分地区暴雨持续。 在北方，西北地区东部至黄淮一带则以晴热天气为主。 南方强降雨集中期已开启，今天（6月13日）多地 …"
+          },
+          {
+            "title": "中国气象局-天气预报",
+            "url": "https://weather.cma.cn/",
+            "snippet": "2026年6月8日 · 江南等地有较强降水和强对流天气 内蒙古新疆等地有大风天气 江淮南部江南北部等地将有较强降水和强对流天气 北方及西南地区仍有大风天气 江汉江淮等地将有较强降水和强对流天气 北 …"
+          },
+          {
+            "title": "【北京今天天气预报】北京天气预报24小时详情_北京天气网",
+            "url": "https://www.tianqi.com/beijing/today/",
+            "snippet": "2024年7月16日 · 北京天气网为您提供北京天气预报24小时详情、北京今日天气预报，包括今日实时温度、24小时降水概率、湿度、pm2.5、风向、紫外线强度等，助您放心出行。"
+          },
+          {
+            "title": "天气,天气预报查询,24小时,今天,明天,未来一周7天,10天,15 ...",
+            "url": "https://tianqi.2345.com/",
+            "snippet": "1 天前 · 2345天气预报准确提供24小时、今天、明天、未来一周7天、10天、15天、30天及40天天气预报查询服务，可以查询全国3259个城区及全球四十天天气预报!并为用户提供生活指数、交通指数、旅 …"
+          },
+          {
+            "title": "国内天气预报",
+            "url": "https://www.nmc.cn/publish/forecast/",
+            "snippet": "中央气象台官方网站提供全国天气预报、气象预警和实时天气信息，帮助公众及时了解天气变化。"
+          },
+          {
+            "title": "北京市, 海淀区 天气预报 | MSN 天气",
+            "url": "https://www.msn.com/zh-cn/weather/forecast/in-%E5%8C%97%E4%BA%AC%E5%B8%82,%E6%B5%B7%E6%B7%80%E5%8C%BA",
+            "snippet": "2026年5月28日 · 使用 MSN 天气 获取 北京市, 海淀区 今天、晚上和明天的每小时准确预测，以及 10 天每日预测和天气雷达。 随时了解降水、严重天气警告、空气质量和野火警报。"
+          }
+        ],
+        "error": ""
+      }
+    },
+    {
+      "id": "image_20260615_094355_824209",
+      "action": "image",
+      "source_name": "upload_20260615_094355_177687_7d9112cf34971e8f0a7c962e718e791e.jpg",
+      "input_image": "outputs/uploads/upload_20260615_094355_177687_7d9112cf34971e8f0a7c962e718e791e.jpg",
+      "annotated_image": "outputs/image_results/image_20260615_094355_824209_annotated.jpg",
+      "recognition_result": {
+        "image": "upload_20260615_094355_177687_7d9112cf34971e8f0a7c962e718e791e.jpg",
+        "width": 1279,
+        "height": 1706,
+        "detections": [
+          {
+            "category": "car",
+            "name_zh": "汽车",
+            "confidence": 1.0,
+            "bbox": [
+              142,
+              480,
+              914,
+              787
+            ],
+            "source": "opencv_mobilenetssd_car"
+          }
+        ],
+        "classification_top5": [
+          {
+            "label": "shopping basket",
+            "confidence": 0.0908
+          },
+          {
+            "label": "toaster",
+            "confidence": 0.0568
+          },
+          {
+            "label": "carpenter's kit, tool kit",
+            "confidence": 0.043
+          },
+          {
+            "label": "hamper",
+            "confidence": 0.0415
+          },
+          {
+            "label": "cornet, horn, trumpet, trump",
+            "confidence": 0.0331
+          }
+        ],
+        "final_labels": [
+          {
+            "category": "car",
+            "name_zh": "汽车",
+            "confidence": 1.0,
+            "source": "opencv_mobilenetssd_car",
+            "raw_label": "car"
+          },
+          {
+            "category": "plant",
+            "name_zh": "植物/草地",
+            "confidence": 0.0331,
+            "source": "squeezenet_classification",
+            "raw_label": "cornet, horn, trumpet, trump"
+          }
+        ]
+      }
+    },
+    {
+      "id": "image_20260615_094423_380850",
+      "action": "image",
+      "source_name": "upload_20260615_094423_336318_20260615093239_563_1.jpg",
+      "input_image": "outputs/uploads/upload_20260615_094423_336318_20260615093239_563_1.jpg",
+      "annotated_image": "outputs/image_results/image_20260615_094423_380850_annotated.jpg",
+      "recognition_result": {
+        "image": "upload_20260615_094423_336318_20260615093239_563_1.jpg",
+        "width": 1000,
+        "height": 562,
+        "detections": [
+          {
+            "category": "face",
+            "name_zh": "人脸",
+            "confidence": 0.86,
+            "bbox": [
+              470,
+              133,
+              185,
+              185
+            ],
+            "source": "opencv_haar_face"
+          },
+          {
+            "category": "person",
+            "name_zh": "人物",
+            "confidence": 0.9955,
+            "bbox": [
+              278,
+              46,
+              408,
+              514
+            ],
+            "source": "opencv_mobilenetssd_person"
+          }
+        ],
+        "classification_top5": [
+          {
+            "label": "military uniform",
+            "confidence": 0.8486
+          },
+          {
+            "label": "cowboy hat, ten-gallon hat",
+            "confidence": 0.0181
+          },
+          {
+            "label": "bulletproof vest",
+            "confidence": 0.0116
+          },
+          {
+            "label": "shower cap",
+            "confidence": 0.0104
+          },
+          {
+            "label": "ballplayer, baseball player",
+            "confidence": 0.0079
+          }
+        ],
+        "final_labels": [
+          {
+            "category": "person",
+            "name_zh": "人物",
+            "confidence": 0.9955,
+            "source": "opencv_mobilenetssd_person",
+            "raw_label": "person"
+          },
+          {
+            "category": "face",
+            "name_zh": "人脸",
+            "confidence": 0.86,
+            "source": "opencv_haar_face",
+            "raw_label": "face"
+          }
+        ]
+      }
+    }
+  ]
+}

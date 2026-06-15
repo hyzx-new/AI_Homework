@@ -1,0 +1,104 @@
+{
+  "id": "image_20260615_091312_822928",
+  "source_name": "face_group_01.jpg",
+  "input_image": "data/images/face_group_01.jpg",
+  "annotated_image": "outputs/image_results/image_20260615_091312_822928_annotated.jpg",
+  "recognition_result": {
+    "image": "face_group_01.jpg",
+    "width": 472,
+    "height": 282,
+    "detections": [
+      {
+        "category": "face",
+        "name_zh": "人脸",
+        "confidence": 0.86,
+        "bbox": [
+          202,
+          23,
+          56,
+          56
+        ],
+        "source": "opencv_haar_face"
+      },
+      {
+        "category": "face",
+        "name_zh": "人脸",
+        "confidence": 0.86,
+        "bbox": [
+          347,
+          57,
+          51,
+          51
+        ],
+        "source": "opencv_haar_face"
+      },
+      {
+        "category": "face",
+        "name_zh": "人脸",
+        "confidence": 0.86,
+        "bbox": [
+          149,
+          49,
+          55,
+          55
+        ],
+        "source": "opencv_haar_face"
+      },
+      {
+        "category": "face",
+        "name_zh": "人脸",
+        "confidence": 0.86,
+        "bbox": [
+          282,
+          64,
+          50,
+          50
+        ],
+        "source": "opencv_haar_face"
+      },
+      {
+        "category": "face",
+        "name_zh": "人脸",
+        "confidence": 0.86,
+        "bbox": [
+          83,
+          69,
+          51,
+          51
+        ],
+        "source": "opencv_haar_face"
+      }
+    ],
+    "classification_top5": [
+      {
+        "label": "lab coat, laboratory coat",
+        "confidence": 0.4708
+      },
+      {
+        "label": "pajama, pyjama, pj's, jammies",
+        "confidence": 0.0906
+      },
+      {
+        "label": "groom, bridegroom",
+        "confidence": 0.0641
+      },
+      {
+        "label": "gown",
+        "confidence": 0.0616
+      },
+      {
+        "label": "hoopskirt, crinoline",
+        "confidence": 0.0575
+      }
+    ],
+    "final_labels": [
+      {
+        "category": "face",
+        "name_zh": "人脸",
+        "confidence": 0.86,
+        "source": "opencv_haar_face",
+        "raw_label": "face"
+      }
+    ]
+  }
+}

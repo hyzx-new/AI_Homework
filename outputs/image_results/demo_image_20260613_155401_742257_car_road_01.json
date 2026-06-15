@@ -1,0 +1,54 @@
+{
+  "source_image": "data\\images\\car_road_01.jpg",
+  "annotated_image": "outputs\\image_results\\demo_image_20260613_155401_742257_car_road_01_annotated.jpg",
+  "result": {
+    "image": "car_road_01.jpg",
+    "width": 2048,
+    "height": 1536,
+    "detections": [
+      {
+        "category": "car",
+        "name_zh": "汽车",
+        "confidence": 1.0,
+        "bbox": [
+          537,
+          55,
+          861,
+          790
+        ],
+        "source": "opencv_mobilenetssd_car"
+      }
+    ],
+    "classification_top5": [
+      {
+        "label": "dishwasher, dish washer, dishwashing machine",
+        "confidence": 0.2473
+      },
+      {
+        "label": "mousetrap",
+        "confidence": 0.1078
+      },
+      {
+        "label": "soap dispenser",
+        "confidence": 0.0302
+      },
+      {
+        "label": "ashcan, trash can, garbage can, wastebin, ash bin, ash-bin, ashbin, dustbin, trash barrel, trash bin",
+        "confidence": 0.0277
+      },
+      {
+        "label": "scale, weighing machine",
+        "confidence": 0.0274
+      }
+    ],
+    "final_labels": [
+      {
+        "category": "car",
+        "name_zh": "汽车",
+        "confidence": 1.0,
+        "source": "opencv_mobilenetssd_car",
+        "raw_label": "car"
+      }
+    ]
+  }
+}

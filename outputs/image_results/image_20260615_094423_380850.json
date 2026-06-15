@@ -1,0 +1,75 @@
+{
+  "id": "image_20260615_094423_380850",
+  "source_name": "upload_20260615_094423_336318_20260615093239_563_1.jpg",
+  "input_image": "outputs/uploads/upload_20260615_094423_336318_20260615093239_563_1.jpg",
+  "annotated_image": "outputs/image_results/image_20260615_094423_380850_annotated.jpg",
+  "recognition_result": {
+    "image": "upload_20260615_094423_336318_20260615093239_563_1.jpg",
+    "width": 1000,
+    "height": 562,
+    "detections": [
+      {
+        "category": "face",
+        "name_zh": "人脸",
+        "confidence": 0.86,
+        "bbox": [
+          470,
+          133,
+          185,
+          185
+        ],
+        "source": "opencv_haar_face"
+      },
+      {
+        "category": "person",
+        "name_zh": "人物",
+        "confidence": 0.9955,
+        "bbox": [
+          278,
+          46,
+          408,
+          514
+        ],
+        "source": "opencv_mobilenetssd_person"
+      }
+    ],
+    "classification_top5": [
+      {
+        "label": "military uniform",
+        "confidence": 0.8486
+      },
+      {
+        "label": "cowboy hat, ten-gallon hat",
+        "confidence": 0.0181
+      },
+      {
+        "label": "bulletproof vest",
+        "confidence": 0.0116
+      },
+      {
+        "label": "shower cap",
+        "confidence": 0.0104
+      },
+      {
+        "label": "ballplayer, baseball player",
+        "confidence": 0.0079
+      }
+    ],
+    "final_labels": [
+      {
+        "category": "person",
+        "name_zh": "人物",
+        "confidence": 0.9955,
+        "source": "opencv_mobilenetssd_person",
+        "raw_label": "person"
+      },
+      {
+        "category": "face",
+        "name_zh": "人脸",
+        "confidence": 0.86,
+        "source": "opencv_haar_face",
+        "raw_label": "face"
+      }
+    ]
+  }
+}

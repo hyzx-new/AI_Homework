@@ -1,0 +1,507 @@
+{
+  "project": "智能综合助手",
+  "generated_at": "2026-06-13 15:54:02",
+  "data_stats": {
+    "images": 21,
+    "image_annotations": 21,
+    "text_annotations": 300,
+    "voice_annotations": 240,
+    "recommendation_interactions": 300,
+    "recommendation_items": 25,
+    "users": 12
+  },
+  "text_metrics": {
+    "sample_count": 300.0,
+    "train_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "vocabulary_size": 219.0
+  },
+  "recommendation_metrics": {
+    "interaction_count": 300.0,
+    "item_count": 25.0,
+    "user_count": 12.0,
+    "training_accuracy": 1.0
+  },
+  "image_demo": {
+    "samples": [
+      {
+        "source_image": "data\\images\\car_road_01.jpg",
+        "annotated_image": "outputs\\image_results\\demo_image_20260613_155401_742257_car_road_01_annotated.jpg",
+        "json": "outputs\\image_results\\demo_image_20260613_155401_742257_car_road_01.json",
+        "labels": [
+          {
+            "category": "car",
+            "name_zh": "汽车",
+            "confidence": 1.0,
+            "source": "opencv_mobilenetssd_car",
+            "raw_label": "car"
+          }
+        ]
+      },
+      {
+        "source_image": "data\\images\\face_portrait_01.jpg",
+        "annotated_image": "outputs\\image_results\\demo_image_20260613_155401_869185_face_portrait_01_annotated.jpg",
+        "json": "outputs\\image_results\\demo_image_20260613_155401_869185_face_portrait_01.json",
+        "labels": [
+          {
+            "category": "face",
+            "name_zh": "人脸",
+            "confidence": 0.86,
+            "source": "opencv_haar_face",
+            "raw_label": "face"
+          }
+        ]
+      },
+      {
+        "source_image": "data\\images\\flower_rose.jpg",
+        "annotated_image": "outputs\\image_results\\demo_image_20260613_155401_951554_flower_rose_annotated.jpg",
+        "json": "outputs\\image_results\\demo_image_20260613_155401_951554_flower_rose.json",
+        "labels": [
+          {
+            "category": "flower",
+            "name_zh": "花卉",
+            "confidence": 0.68,
+            "source": "annotation_assisted_demo",
+            "raw_label": "dataset annotation"
+          }
+        ]
+      },
+      {
+        "source_image": "data\\images\\plant_grass.jpg",
+        "annotated_image": "outputs\\image_results\\demo_image_20260613_155402_010254_plant_grass_annotated.jpg",
+        "json": "outputs\\image_results\\demo_image_20260613_155402_010254_plant_grass.json",
+        "labels": [
+          {
+            "category": "plant",
+            "name_zh": "植物/草地",
+            "confidence": 0.4989,
+            "source": "opencv_mobilenetssd_pottedplant",
+            "raw_label": "plant"
+          }
+        ]
+      },
+      {
+        "source_image": "data\\images\\animal_cat.jpg",
+        "annotated_image": "outputs\\image_results\\demo_image_20260613_155402_088260_animal_cat_annotated.jpg",
+        "json": "outputs\\image_results\\demo_image_20260613_155402_088260_animal_cat.json",
+        "labels": [
+          {
+            "category": "cat",
+            "name_zh": "猫",
+            "confidence": 0.9997,
+            "source": "opencv_mobilenetssd_cat",
+            "raw_label": "cat"
+          }
+        ]
+      },
+      {
+        "source_image": "data\\images\\animal_dog.jpg",
+        "annotated_image": "outputs\\image_results\\demo_image_20260613_155402_166613_animal_dog_annotated.jpg",
+        "json": "outputs\\image_results\\demo_image_20260613_155402_166613_animal_dog.json",
+        "labels": [
+          {
+            "category": "dog",
+            "name_zh": "狗",
+            "confidence": 0.9886,
+            "source": "opencv_mobilenetssd_dog",
+            "raw_label": "dog"
+          }
+        ]
+      }
+    ]
+  },
+  "text_demo": {
+    "positive": {
+      "text": "哈哈哈，这个页面很好用，识别结果也很清楚。",
+      "label": "positive",
+      "label_zh": "正向",
+      "scores": {
+        "negative": 0.0111,
+        "middle": 0.0063,
+        "positive": 0.9827
+      },
+      "keywords": [
+        "哈哈哈",
+        "页面",
+        "识别",
+        "结果",
+        "清楚"
+      ],
+      "suggestion": "用户情绪较积极，可以确认满意点，并继续推荐相关服务或内容。"
+    },
+    "middle": {
+      "text": "一般般，还行，我想再看看后续效果。",
+      "label": "middle",
+      "label_zh": "中间",
+      "scores": {
+        "negative": 0.0208,
+        "middle": 0.9568,
+        "positive": 0.0224
+      },
+      "keywords": [
+        "一般般",
+        "看看",
+        "后续",
+        "效果"
+      ],
+      "suggestion": "用户情绪处于中间状态，建议继续询问具体需求，并给出清晰步骤或补充信息。"
+    },
+    "negative": {
+      "text": "一直报错，结果不准确，我不满意。",
+      "label": "negative",
+      "label_zh": "负向",
+      "scores": {
+        "negative": 0.67,
+        "middle": 0.0112,
+        "positive": 0.3188
+      },
+      "keywords": [
+        "一直",
+        "报错",
+        "结果",
+        "准确",
+        "满意"
+      ],
+      "suggestion": "检测到明显不满情绪，建议先安抚用户，再确认问题细节并给出处理方案。"
+    }
+  },
+  "voice_demo": {
+    "question": {
+      "transcript": "这是不是汽车？",
+      "intent": "image_recognition",
+      "intent_zh": "图像识别指令",
+      "confidence": 1.0,
+      "speech_act": "question",
+      "speech_act_zh": "疑问",
+      "keywords": [
+        "是不是",
+        "汽车"
+      ],
+      "topics": [
+        "图像识别"
+      ],
+      "slots": {
+        "功能领域": "图像识别",
+        "图像目标": "汽车"
+      },
+      "reply": "已识别为图像识别相关语音，请在图像识别区域上传图片或选择示例图片。",
+      "speech_act_scores": {
+        "疑问": 0.7234,
+        "肯定": 0.4262,
+        "否定": 0.5047,
+        "指令": 0.0224,
+        "感叹": 0.0224,
+        "其他": 0.1009
+      },
+      "scores": {
+        "图像识别指令": 1.0,
+        "文本处理指令": 0.1572,
+        "智能推荐指令": 0.0662,
+        "语音交互指令": 0.0662,
+        "结果咨询": 0.0662,
+        "问候交流": 0.0662,
+        "重复播报": 0.0662,
+        "功能咨询": 0.0662,
+        "未明确意图": 0.1489
+      }
+    },
+    "affirmative": {
+      "transcript": "是的，这就是汽车。",
+      "intent": "image_recognition",
+      "intent_zh": "图像识别指令",
+      "confidence": 1.0,
+      "speech_act": "affirmative",
+      "speech_act_zh": "肯定",
+      "keywords": [
+        "就是",
+        "汽车"
+      ],
+      "topics": [
+        "图像识别"
+      ],
+      "slots": {
+        "功能领域": "图像识别",
+        "图像目标": "汽车"
+      },
+      "reply": "已识别为图像识别相关语音，请在图像识别区域上传图片或选择示例图片。",
+      "speech_act_scores": {
+        "疑问": 0.0655,
+        "肯定": 1.0,
+        "否定": 0.0655,
+        "指令": 0.0655,
+        "感叹": 0.0655,
+        "其他": 0.2945
+      },
+      "scores": {
+        "图像识别指令": 1.0,
+        "文本处理指令": 0.0714,
+        "智能推荐指令": 0.0714,
+        "语音交互指令": 0.0714,
+        "结果咨询": 0.0714,
+        "问候交流": 0.0714,
+        "重复播报": 0.0714,
+        "功能咨询": 0.0714,
+        "未明确意图": 0.1607
+      }
+    },
+    "negative": {
+      "transcript": "不要识别这张图。",
+      "intent": "image_recognition",
+      "intent_zh": "图像识别指令",
+      "confidence": 1.0,
+      "speech_act": "negative",
+      "speech_act_zh": "否定",
+      "keywords": [
+        "不要",
+        "识别",
+        "张图"
+      ],
+      "topics": [
+        "图像识别"
+      ],
+      "slots": {
+        "功能领域": "图像识别"
+      },
+      "reply": "已识别为图像识别相关语音，请在图像识别区域上传图片或选择示例图片。",
+      "speech_act_scores": {
+        "疑问": 0.0259,
+        "肯定": 0.4921,
+        "否定": 0.5827,
+        "指令": 0.5568,
+        "感叹": 0.0259,
+        "其他": 0.1165
+      },
+      "scores": {
+        "图像识别指令": 1.0,
+        "文本处理指令": 0.0613,
+        "智能推荐指令": 0.0613,
+        "语音交互指令": 0.1737,
+        "结果咨询": 0.1737,
+        "问候交流": 0.0613,
+        "重复播报": 0.0613,
+        "功能咨询": 0.0613,
+        "未明确意图": 0.1379
+      }
+    },
+    "command": {
+      "transcript": "帮我识别这张图片。",
+      "intent": "image_recognition",
+      "intent_zh": "图像识别指令",
+      "confidence": 1.0,
+      "speech_act": "command",
+      "speech_act_zh": "指令",
+      "keywords": [
+        "识别",
+        "这张",
+        "图片"
+      ],
+      "topics": [
+        "图像识别"
+      ],
+      "slots": {
+        "功能领域": "图像识别"
+      },
+      "reply": "已识别为图像识别相关语音，请在图像识别区域上传图片或选择示例图片。",
+      "speech_act_scores": {
+        "疑问": 0.0486,
+        "肯定": 0.0486,
+        "否定": 0.0486,
+        "指令": 1.0,
+        "感叹": 0.0486,
+        "其他": 0.2189
+      },
+      "scores": {
+        "图像识别指令": 1.0,
+        "文本处理指令": 0.0462,
+        "智能推荐指令": 0.0462,
+        "语音交互指令": 0.1308,
+        "结果咨询": 0.1308,
+        "问候交流": 0.0462,
+        "重复播报": 0.0462,
+        "功能咨询": 0.0462,
+        "未明确意图": 0.1038
+      }
+    },
+    "exclamation": {
+      "transcript": "太好了，识别成功了！",
+      "intent": "image_recognition",
+      "intent_zh": "图像识别指令",
+      "confidence": 1.0,
+      "speech_act": "exclamation",
+      "speech_act_zh": "感叹",
+      "keywords": [
+        "太好了",
+        "识别",
+        "成功"
+      ],
+      "topics": [
+        "图像识别"
+      ],
+      "slots": {
+        "功能领域": "图像识别"
+      },
+      "reply": "已识别为图像识别相关语音，请在图像识别区域上传图片或选择示例图片。",
+      "speech_act_scores": {
+        "疑问": 0.034,
+        "肯定": 0.034,
+        "否定": 0.034,
+        "指令": 0.7302,
+        "感叹": 0.8151,
+        "其他": 0.1528
+      },
+      "scores": {
+        "图像识别指令": 1.0,
+        "文本处理指令": 0.0613,
+        "智能推荐指令": 0.0613,
+        "语音交互指令": 0.1737,
+        "结果咨询": 0.1737,
+        "问候交流": 0.0613,
+        "重复播报": 0.0613,
+        "功能咨询": 0.0613,
+        "未明确意图": 0.1379
+      }
+    },
+    "other": {
+      "transcript": "今天先记录一段话。",
+      "intent": "unknown",
+      "intent_zh": "未明确意图",
+      "confidence": 0.4497,
+      "speech_act": "other",
+      "speech_act_zh": "其他",
+      "keywords": [
+        "今天",
+        "记录",
+        "一段话"
+      ],
+      "topics": [],
+      "slots": {},
+      "reply": "已记录关键词：今天、记录、一段话。",
+      "speech_act_scores": {
+        "疑问": 0.072,
+        "肯定": 0.072,
+        "否定": 0.072,
+        "指令": 0.072,
+        "感叹": 0.072,
+        "其他": 0.324
+      },
+      "scores": {
+        "图像识别指令": 0.076,
+        "文本处理指令": 0.076,
+        "智能推荐指令": 0.076,
+        "语音交互指令": 0.076,
+        "结果咨询": 0.076,
+        "问候交流": 0.076,
+        "重复播报": 0.076,
+        "功能咨询": 0.076,
+        "未明确意图": 0.4497
+      }
+    }
+  },
+  "recommendation_demo": {
+    "user_id": "u001",
+    "interest_text": "我想学习人工智能、Python 编程和数据分析",
+    "keywords": [
+      "学习",
+      "人工智能",
+      "Python",
+      "编程",
+      "数据分析"
+    ],
+    "recommendations": [
+      {
+        "item_id": "item_022",
+        "title": "数据报表自动化",
+        "item_type": "video",
+        "category": "学习",
+        "tags": [
+          "数据分析",
+          "职场"
+        ],
+        "description": "适合关注数据分析、职场的用户，可根据兴趣文本和历史偏好推荐。",
+        "score": 0.9994,
+        "reason": "匹配兴趣：数据分析、职场"
+      },
+      {
+        "item_id": "item_002",
+        "title": "Python 编程实战训练",
+        "item_type": "course",
+        "category": "学习",
+        "tags": [
+          "编程",
+          "人工智能",
+          "数据分析"
+        ],
+        "description": "适合关注编程、人工智能的用户，可根据兴趣文本和历史偏好推荐。",
+        "score": 0.9994,
+        "reason": "匹配兴趣：编程、人工智能、数据分析"
+      },
+      {
+        "item_id": "item_003",
+        "title": "机器学习基础路线图",
+        "item_type": "article",
+        "category": "学习",
+        "tags": [
+          "人工智能",
+          "数据分析",
+          "阅读"
+        ],
+        "description": "适合关注人工智能、数据分析的用户，可根据兴趣文本和历史偏好推荐。",
+        "score": 0.9426,
+        "reason": "匹配兴趣：人工智能、数据分析"
+      },
+      {
+        "item_id": "item_001",
+        "title": "人工智能入门微课程",
+        "item_type": "course",
+        "category": "学习",
+        "tags": [
+          "人工智能",
+          "阅读",
+          "职场"
+        ],
+        "description": "适合关注人工智能、阅读的用户，可根据兴趣文本和历史偏好推荐。",
+        "score": 0.9061,
+        "reason": "匹配兴趣：人工智能、职场"
+      },
+      {
+        "item_id": "item_025",
+        "title": "办公自动化脚本实践",
+        "item_type": "course",
+        "category": "职场",
+        "tags": [
+          "编程",
+          "职场",
+          "数据分析"
+        ],
+        "description": "适合关注编程、职场的用户，可根据兴趣文本和历史偏好推荐。",
+        "score": 0.8656,
+        "reason": "匹配兴趣：编程、职场、数据分析"
+      },
+      {
+        "item_id": "item_005",
+        "title": "SQL 数据分析练习清单",
+        "item_type": "article",
+        "category": "学习",
+        "tags": [
+          "数据分析",
+          "编程"
+        ],
+        "description": "适合关注数据分析、编程的用户，可根据兴趣文本和历史偏好推荐。",
+        "score": 0.8648,
+        "reason": "匹配兴趣：数据分析、编程"
+      }
+    ],
+    "metrics": {
+      "interaction_count": 300.0,
+      "item_count": 25.0,
+      "user_count": 12.0,
+      "training_accuracy": 1.0
+    }
+  },
+  "report_files": {
+    "markdown": "report\\智能综合助手_期末考查报告.md",
+    "docx": "report\\智能综合助手_期末考查报告.docx",
+    "summary_json": "report\\智能综合助手_报告摘要.json"
+  },
+  "zip_package": "D:\\桌面\\序号_姓名_学号_智能综合助手.zip"
+}

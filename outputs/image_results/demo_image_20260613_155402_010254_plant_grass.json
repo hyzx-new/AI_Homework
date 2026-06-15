@@ -1,0 +1,54 @@
+{
+  "source_image": "data\\images\\plant_grass.jpg",
+  "annotated_image": "outputs\\image_results\\demo_image_20260613_155402_010254_plant_grass_annotated.jpg",
+  "result": {
+    "image": "plant_grass.jpg",
+    "width": 800,
+    "height": 600,
+    "detections": [
+      {
+        "category": "plant",
+        "name_zh": "植物/草地",
+        "confidence": 0.4989,
+        "bbox": [
+          224,
+          204,
+          405,
+          331
+        ],
+        "source": "opencv_mobilenetssd_pottedplant"
+      }
+    ],
+    "classification_top5": [
+      {
+        "label": "hermit crab",
+        "confidence": 0.5359
+      },
+      {
+        "label": "rock crab, Cancer irroratus",
+        "confidence": 0.1005
+      },
+      {
+        "label": "crayfish, crawfish, crawdad, crawdaddy",
+        "confidence": 0.0838
+      },
+      {
+        "label": "fiddler crab",
+        "confidence": 0.0726
+      },
+      {
+        "label": "scorpion",
+        "confidence": 0.0428
+      }
+    ],
+    "final_labels": [
+      {
+        "category": "plant",
+        "name_zh": "植物/草地",
+        "confidence": 0.4989,
+        "source": "opencv_mobilenetssd_pottedplant",
+        "raw_label": "plant"
+      }
+    ]
+  }
+}

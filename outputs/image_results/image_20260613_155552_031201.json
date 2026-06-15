@@ -1,0 +1,56 @@
+{
+  "id": "image_20260613_155552_031201",
+  "source_name": "upload_20260613_155551_967167_car8.jpg",
+  "input_image": "outputs/uploads/upload_20260613_155551_967167_car8.jpg",
+  "annotated_image": "outputs/image_results/image_20260613_155552_031201_annotated.jpg",
+  "recognition_result": {
+    "image": "upload_20260613_155551_967167_car8.jpg",
+    "width": 1280,
+    "height": 960,
+    "detections": [
+      {
+        "category": "face",
+        "name_zh": "人脸",
+        "confidence": 0.86,
+        "bbox": [
+          38,
+          352,
+          67,
+          67
+        ],
+        "source": "opencv_haar_face"
+      }
+    ],
+    "classification_top5": [
+      {
+        "label": "remote control, remote",
+        "confidence": 0.4446
+      },
+      {
+        "label": "joystick",
+        "confidence": 0.1966
+      },
+      {
+        "label": "cellular telephone, cellular phone, cellphone, cell, mobile phone",
+        "confidence": 0.0414
+      },
+      {
+        "label": "iPod",
+        "confidence": 0.0376
+      },
+      {
+        "label": "scale, weighing machine",
+        "confidence": 0.0228
+      }
+    ],
+    "final_labels": [
+      {
+        "category": "face",
+        "name_zh": "人脸",
+        "confidence": 0.86,
+        "source": "opencv_haar_face",
+        "raw_label": "face"
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "image_20260615_091251_026785",
+  "source_name": "car11.jpg",
+  "input_image": "data/images/car11.jpg",
+  "annotated_image": "outputs/image_results/image_20260615_091251_026785_annotated.jpg",
+  "recognition_result": {
+    "image": "car11.jpg",
+    "width": 800,
+    "height": 1422,
+    "detections": [
+      {
+        "category": "car",
+        "name_zh": "汽车",
+        "confidence": 1.0,
+        "bbox": [
+          8,
+          759,
+          746,
+          401
+        ],
+        "source": "opencv_mobilenetssd_car"
+      }
+    ],
+    "classification_top5": [
+      {
+        "label": "cab, hack, taxi, taxicab",
+        "confidence": 0.0898
+      },
+      {
+        "label": "sundial",
+        "confidence": 0.0852
+      },
+      {
+        "label": "convertible",
+        "confidence": 0.0752
+      },
+      {
+        "label": "beach wagon, station wagon, wagon, estate car, beach waggon, station waggon, waggon",
+        "confidence": 0.0595
+      },
+      {
+        "label": "tank, army tank, armored combat vehicle, armoured combat vehicle",
+        "confidence": 0.0552
+      }
+    ],
+    "final_labels": [
+      {
+        "category": "car",
+        "name_zh": "汽车",
+        "confidence": 1.0,
+        "source": "opencv_mobilenetssd_car",
+        "raw_label": "car"
+      }
+    ]
+  }
+}

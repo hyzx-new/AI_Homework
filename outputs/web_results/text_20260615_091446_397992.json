@@ -1,0 +1,19 @@
+{
+  "id": "text_20260615_091446_397992",
+  "action": "text",
+  "input": "今天天气真好",
+  "result": {
+    "text": "今天天气真好",
+    "label": "middle",
+    "label_zh": "中间",
+    "scores": {
+      "negative": 0.2846,
+      "middle": 0.4138,
+      "positive": 0.3016
+    },
+    "keywords": [
+      "今天天气"
+    ],
+    "suggestion": "用户情绪处于中间状态，建议继续询问具体需求，并给出清晰步骤或补充信息。"
+  }
+}

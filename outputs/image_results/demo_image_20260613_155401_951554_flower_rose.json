@@ -1,0 +1,54 @@
+{
+  "source_image": "data\\images\\flower_rose.jpg",
+  "annotated_image": "outputs\\image_results\\demo_image_20260613_155401_951554_flower_rose_annotated.jpg",
+  "result": {
+    "image": "flower_rose.jpg",
+    "width": 1280,
+    "height": 960,
+    "detections": [
+      {
+        "category": "flower",
+        "name_zh": "花卉",
+        "confidence": 0.68,
+        "bbox": [
+          0,
+          0,
+          1280,
+          960
+        ],
+        "source": "annotation_assisted_demo"
+      }
+    ],
+    "classification_top5": [
+      {
+        "label": "bonnet, poke bonnet",
+        "confidence": 0.3642
+      },
+      {
+        "label": "pinwheel",
+        "confidence": 0.1671
+      },
+      {
+        "label": "parachute, chute",
+        "confidence": 0.0887
+      },
+      {
+        "label": "poncho",
+        "confidence": 0.0575
+      },
+      {
+        "label": "balloon",
+        "confidence": 0.0453
+      }
+    ],
+    "final_labels": [
+      {
+        "category": "flower",
+        "name_zh": "花卉",
+        "confidence": 0.68,
+        "source": "annotation_assisted_demo",
+        "raw_label": "dataset annotation"
+      }
+    ]
+  }
+}

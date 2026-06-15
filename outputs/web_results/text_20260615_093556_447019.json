@@ -1,0 +1,17 @@
+{
+  "id": "text_20260615_093556_447019",
+  "action": "text",
+  "input": "傻逼",
+  "result": {
+    "text": "傻逼",
+    "label": "negative",
+    "label_zh": "负向",
+    "scores": {
+      "negative": 0.7269,
+      "middle": 0.2153,
+      "positive": 0.0578
+    },
+    "keywords": [],
+    "suggestion": "检测到明显不满情绪，建议先安抚用户，再确认问题细节并给出处理方案。"
+  }
+}

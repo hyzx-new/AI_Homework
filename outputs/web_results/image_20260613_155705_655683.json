@@ -1,0 +1,57 @@
+{
+  "id": "image_20260613_155705_655683",
+  "action": "image",
+  "source_name": "animal_cat.jpg",
+  "input_image": "data/images/animal_cat.jpg",
+  "annotated_image": "outputs/image_results/image_20260613_155705_655683_annotated.jpg",
+  "recognition_result": {
+    "image": "animal_cat.jpg",
+    "width": 1280,
+    "height": 1278,
+    "detections": [
+      {
+        "category": "cat",
+        "name_zh": "猫",
+        "confidence": 0.9997,
+        "bbox": [
+          3,
+          2,
+          1009,
+          1273
+        ],
+        "source": "opencv_mobilenetssd_cat"
+      }
+    ],
+    "classification_top5": [
+      {
+        "label": "Egyptian cat",
+        "confidence": 0.4226
+      },
+      {
+        "label": "tabby, tabby cat",
+        "confidence": 0.1893
+      },
+      {
+        "label": "plastic bag",
+        "confidence": 0.1126
+      },
+      {
+        "label": "tiger cat",
+        "confidence": 0.1068
+      },
+      {
+        "label": "lynx, catamount",
+        "confidence": 0.0479
+      }
+    ],
+    "final_labels": [
+      {
+        "category": "cat",
+        "name_zh": "猫",
+        "confidence": 0.9997,
+        "source": "opencv_mobilenetssd_cat",
+        "raw_label": "cat"
+      }
+    ]
+  }
+}
